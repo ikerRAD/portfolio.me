@@ -1,0 +1,10 @@
+import type { Locale } from '../data/content';
+
+export function formatProfileDate(value: string, locale: Locale): string {
+  const date = new Date(`${value}T12:00:00Z`);
+  return new Intl.DateTimeFormat(locale === 'es' ? 'es-ES' : 'en-GB', {
+    month: 'long',
+    year: 'numeric',
+    timeZone: 'UTC'
+  }).format(date);
+}

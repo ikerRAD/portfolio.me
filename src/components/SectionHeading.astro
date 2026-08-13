@@ -1,0 +1,32 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  kicker: string;
+  title: string;
+  body?: string;
+  href?: string;
+  linkLabel?: string;
+  align?: 'left' | 'split';
+}
+
+const { kicker, title, body, href, linkLabel, align = 'split' } = Astro.props;
+---
+
+<header class:list={['section-heading', `section-heading--${align}`]}>
+  <div class="section-heading__title">
+    <p class="eyebrow">{kicker}</p>
+    <h2>{title}</h2>
+  </div>
+  {(body || (href && linkLabel)) && (
+    <div class="section-heading__aside">
+      {body && <p>{body}</p>}
+      {href && linkLabel && (
+        <a class="text-link" href={href}>
+          <span>{linkLabel}</span>
+          <Icon name="arrow-right" size={17} />
+        </a>
+      )}
+    </div>
+  )}
+</header>

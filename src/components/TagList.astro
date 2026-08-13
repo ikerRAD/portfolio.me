@@ -1,0 +1,13 @@
+---
+interface Props {
+  items: string[];
+  label?: string;
+  compact?: boolean;
+}
+
+const { items, label, compact = false } = Astro.props;
+---
+
+<ul class:list={['tag-list', compact && 'tag-list--compact']} aria-label={label}>
+  {items.map((item) => <li>{item}</li>)}
+</ul>

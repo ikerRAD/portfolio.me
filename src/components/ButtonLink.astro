@@ -1,0 +1,34 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  href: string;
+  label: string;
+  variant?: 'primary' | 'secondary' | 'quiet';
+  icon?: 'arrow-right' | 'arrow-up-right' | 'download' | 'linkedin';
+  external?: boolean;
+  download?: boolean;
+  class?: string;
+}
+
+const {
+  href,
+  label,
+  variant = 'primary',
+  icon = 'arrow-right',
+  external = false,
+  download = false,
+  class: className
+} = Astro.props;
+---
+
+<a
+  class:list={['button-link', `button-link--${variant}`, className]}
+  href={href}
+  target={external ? '_blank' : undefined}
+  rel={external ? 'noreferrer noopener' : undefined}
+  download={download || undefined}
+>
+  <span>{label}</span>
+  <Icon name={icon} size={18} />
+</a>

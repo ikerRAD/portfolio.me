@@ -1,0 +1,50 @@
+---
+import { getContent, site, type Locale } from '../data/content';
+import { formatProfileDate } from '../utils/date';
+import { localizedPath } from '../utils/paths';
+import Icon from './Icon.astro';
+
+interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+const content = getContent(lang);
+const updated = formatProfileDate(site.profileUpdated, lang);
+---
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="site-footer__cta">
+      <div>
+        <p class="eyebrow">{lang === 'es' ? 'Contacto' : 'Contact'}</p>
+        <h2>{lang === 'es' ? '¿Te interesa cómo pienso y construyo?' : 'Interested in how I think and build?'}</h2>
+      </div>
+      <a class="footer-linkedin" href={site.linkedin} target="_blank" rel="noreferrer noopener">
+        <span>{content.common.linkedin}</span>
+        <Icon name="arrow-up-right" size={20} />
+      </a>
+    </div>
+
+    <div class="site-footer__bottom">
+      <div class="site-footer__identity">
+        <span class="brand__mark" aria-hidden="true">IPG</span>
+        <div>
+          <strong>{site.name}</strong>
+          <span>{content.home.role} · {content.home.specialty}</span>
+        </div>
+      </div>
+      <nav aria-label={lang === 'es' ? 'Navegación secundaria' : 'Secondary navigation'}>
+        <a href={localizedPath(lang)}>{content.nav.home}</a>
+        <a href={localizedPath(lang, 'experience')}>{content.nav.experience}</a>
+        <a href={localizedPath(lang, 'projects')}>{content.nav.projects}</a>
+        <a href={localizedPath(lang, 'about')}>{content.nav.about}</a>
+        <a href={localizedPath(lang, 'cv')}>{content.nav.cv}</a>
+      </nav>
+      <div class="site-footer__meta">
+        <span>{content.common.lastUpdated}: {updated}</span>
+        <span>© {new Date().getFullYear()} {site.shortName}</span>
+      </div>
+    </div>
+  </div>
+</footer>

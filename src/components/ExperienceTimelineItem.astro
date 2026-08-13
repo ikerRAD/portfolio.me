@@ -1,0 +1,66 @@
+---
+import TagList from './TagList.astro';
+
+interface Metric {
+  value: string;
+  label: string;
+}
+
+interface Experience {
+  id: string;
+  company: string;
+  role: string;
+  start: string;
+  end: string | null;
+  period: string;
+  summary: string;
+  highlights: string[];
+  metrics: Metric[];
+  metricNote?: string;
+  technologies: string[];
+}
+
+interface Props {
+  experience: Experience;
+  index: number;
+}
+
+const { experience, index } = Astro.props;
+---
+
+<article class="timeline-item" id={experience.id}>
+  <div class="timeline-item__rail" aria-hidden="true">
+    <span class="timeline-item__number">{String(index + 1).padStart(2, '0')}</span>
+    <span class="timeline-item__line"></span>
+  </div>
+
+  <div class="timeline-item__meta">
+    <p class="timeline-item__company">{experience.company}</p>
+    <p class="timeline-item__period">
+      <time datetime={experience.start}>{experience.period}</time>
+    </p>
+  </div>
+
+  <div class="timeline-item__content">
+    <h2>{experience.role}</h2>
+    <p class="timeline-item__summary">{experience.summary}</p>
+
+    <ul class="timeline-item__highlights">
+      {experience.highlights.map((highlight) => <li>{highlight}</li>)}
+    </ul>
+
+    {experience.metrics.length > 0 && (
+      <div class="metric-grid">
+        {experience.metrics.map((metric) => (
+          <div class="metric-card">
+            <strong>{metric.value}</strong>
+            <span>{metric.label}</span>
+          </div>
+        ))}
+      </div>
+    )}
+    {experience.metricNote && <p class="timeline-item__note">{experience.metricNote}</p>}
+
+    <TagList items={experience.technologies} />
+  </div>
+</article>

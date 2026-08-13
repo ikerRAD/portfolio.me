@@ -1,0 +1,38 @@
+---
+import TagList from './TagList.astro';
+import Icon from './Icon.astro';
+
+interface Project {
+  id: string;
+  name: string;
+  type: string;
+  status: string;
+  summary: string;
+  detail: string;
+  technologies: string[];
+}
+
+interface Props {
+  project: Project;
+  href?: string;
+  compact?: boolean;
+}
+
+const { project, href, compact = false } = Astro.props;
+---
+
+<article class:list={['project-card', compact && 'project-card--compact']}>
+  <div class="project-card__topline">
+    <span>{project.type}</span>
+    <span class="status-pill">{project.status}</span>
+  </div>
+  <h3>{project.name}</h3>
+  <p>{project.summary}</p>
+  {!compact && <p class="project-card__detail">{project.detail}</p>}
+  <TagList items={project.technologies} compact />
+  {href && (
+    <a class="project-card__link" href={href} aria-label={project.name}>
+      <Icon name="arrow-up-right" size={19} />
+    </a>
+  )}
+</article>

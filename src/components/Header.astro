@@ -1,0 +1,126 @@
+---
+import { getContent, site, type Locale } from '../data/content';
+import { localizedPath, type RouteId } from '../utils/paths';
+import { resolveResume } from '../utils/resume';
+import Icon from './Icon.astro';
+
+interface Props {
+  lang: Locale;
+  route: RouteId;
+}
+
+const { lang, route } = Astro.props;
+const content = getContent(lang);
+const resume = resolveResume(lang);
+const navItems = [
+  { id: '', label: content.nav.home },
+  { id: 'experience', label: content.nav.experience },
+  { id: 'projects', label: content.nav.projects },
+  { id: 'about', label: content.nav.about }
+] as const;
+
+const activeRoute = route.startsWith('projects') ? 'projects' : route;
+---
+
+<header class="site-header">
+  <div class="shell site-header__inner">
+    <a class="brand" href={localizedPath(lang)} aria-label={`${site.name} — ${content.nav.home}`}>
+      <span class="brand__mark" aria-hidden="true">IPG</span>
+      <span class="brand__name">{site.name}</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label={lang === 'es' ? 'Navegación principal' : 'Primary navigation'}>
+      {navItems.map((item) => (
+        <a
+          href={localizedPath(lang, item.id)}
+          class:list={['desktop-nav__link', activeRoute === item.id && 'is-active']}
+          aria-current={activeRoute === item.id ? 'page' : undefined}
+        >
+          {item.label}
+        </a>
+      ))}
+    </nav>
+
+    <div class="site-header__actions">
+      <div class="language-switch" aria-label={content.common.language}>
+        <a
+          href={localizedPath('es', route)}
+          lang="es"
+          class:list={[lang === 'es' && 'is-active']}
+          aria-current={lang === 'es' ? 'page' : undefined}
+        >ES</a>
+        <span aria-hidden="true">/</span>
+        <a
+          href={localizedPath('en', route)}
+          lang="en"
+          class:list={[lang === 'en' && 'is-active']}
+          aria-current={lang === 'en' ? 'page' : undefined}
+        >EN</a>
+      </div>
+
+      <button
+        class="icon-button theme-toggle"
+        type="button"
+        data-theme-toggle
+        data-label-dark={content.common.themeDark}
+        data-label-light={content.common.themeLight}
+        aria-label={content.common.themeDark}
+        title={content.common.themeDark}
+      >
+        <Icon name="moon" size={18} class="theme-toggle__moon" />
+        <Icon name="sun" size={18} class="theme-toggle__sun" />
+      </button>
+
+      <a class="icon-button header-linkedin" href={site.linkedin} target="_blank" rel="noreferrer noopener" aria-label={content.common.linkedin}>
+        <Icon name="linkedin" size={19} />
+      </a>
+
+      <a class="header-cv" href={resume.href} download>
+        <Icon name="download" size={16} />
+        <span>CV</span>
+      </a>
+    </div>
+
+    <details class="mobile-menu" data-mobile-menu>
+      <summary aria-label={content.common.menu}>
+        <Icon name="menu" size={22} />
+      </summary>
+      <div class="mobile-menu__panel">
+        <nav aria-label={lang === 'es' ? 'Navegación móvil' : 'Mobile navigation'}>
+          {navItems.map((item) => (
+            <a
+              href={localizedPath(lang, item.id)}
+              class:list={[activeRoute === item.id && 'is-active']}
+              aria-current={activeRoute === item.id ? 'page' : undefined}
+            >
+              {item.label}
+            </a>
+          ))}
+          <a href={localizedPath(lang, 'cv')}>{content.nav.cv}</a>
+        </nav>
+        <div class="mobile-menu__actions">
+          <a href={resume.href} download><Icon name="download" size={17} />{content.common.downloadCv}</a>
+          <a href={site.linkedin} target="_blank" rel="noreferrer noopener"><Icon name="linkedin" size={17} />{content.common.linkedin}</a>
+        </div>
+        <div class="mobile-menu__bottom">
+          <div class="language-switch" aria-label={content.common.language}>
+            <a href={localizedPath('es', route)} class:list={[lang === 'es' && 'is-active']}>ES</a>
+            <span>/</span>
+            <a href={localizedPath('en', route)} class:list={[lang === 'en' && 'is-active']}>EN</a>
+          </div>
+          <button
+            class="icon-button theme-toggle"
+            type="button"
+            data-theme-toggle
+            data-label-dark={content.common.themeDark}
+            data-label-light={content.common.themeLight}
+            aria-label={content.common.themeDark}
+          >
+            <Icon name="moon" size={18} class="theme-toggle__moon" />
+            <Icon name="sun" size={18} class="theme-toggle__sun" />
+          </button>
+        </div>
+      </div>
+    </details>
+  </div>
+</header>

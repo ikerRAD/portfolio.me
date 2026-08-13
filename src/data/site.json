@@ -1,0 +1,25 @@
+{
+  "name": "Iker Pintado García",
+  "shortName": "Iker Pintado",
+  "defaultLocale": "es",
+  "locales": [
+    "es",
+    "en"
+  ],
+  "linkedin": "https://www.linkedin.com/in/iker-pintado-garc%C3%ADa-008395201",
+  "googlePlay": "https://play.google.com/store/apps/details?id=app.dev.gymgoals",
+  "profileUpdated": "2026-07-27",
+  "showAcademicDetails": false,
+  "location": {
+    "es": "España",
+    "en": "Spain"
+  },
+  "portrait": {
+    "src": null,
+    "alt": {
+      "es": "Retrato de Iker Pintado García",
+      "en": "Portrait of Iker Pintado García"
+    }
+  },
+  "timeZone": "Europe/Madrid"
+}

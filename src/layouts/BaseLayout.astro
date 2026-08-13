@@ -1,0 +1,141 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { getContent, site, type Locale } from '../data/content';
+import { absoluteUrl, localizedPath, withBase, type RouteId } from '../utils/paths';
+import '../styles/global.css';
+
+interface Props {
+  lang: Locale;
+  route: RouteId;
+  title?: string;
+  description?: string;
+  image?: string;
+  noindex?: boolean;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const {
+  lang,
+  route,
+  title,
+  description,
+  image = '/og-default.png',
+  noindex = false,
+  jsonLd
+} = Astro.props;
+
+const content = getContent(lang);
+const pageTitle = title ?? content.meta.defaultTitle;
+const pageDescription = description ?? content.meta.defaultDescription;
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString() : Astro.url.toString();
+const ogImage = absoluteUrl(withBase(image), Astro.site);
+const alternateLocales = site.locales.map((locale) => ({
+  locale,
+  href: Astro.site ? new URL(localizedPath(locale as Locale, route), Astro.site).toString() : localizedPath(locale as Locale, route)
+}));
+const schemas = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+---
+
+<!doctype html>
+<html lang={lang} data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="description" content={pageDescription} />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f3f0e9" data-theme-color />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+
+    <title>{pageTitle}</title>
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
+    <link rel="manifest" href={withBase('/site.webmanifest')} />
+    <link rel="sitemap" href={withBase('/sitemap-index.xml')} />
+
+    {alternateLocales.map(({ locale, href }) => (
+      <link rel="alternate" hreflang={locale} href={href} />
+    ))}
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href={Astro.site ? new URL(localizedPath(site.defaultLocale as Locale, route), Astro.site).toString() : localizedPath(site.defaultLocale as Locale, route)}
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:locale" content={lang === 'es' ? 'es_ES' : 'en_GB'} />
+    <meta property="og:locale:alternate" content={lang === 'es' ? 'en_GB' : 'es_ES'} />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    {ogImage && <meta name="twitter:image" content={ogImage} />}
+
+    {schemas.map((schema) => (
+      <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+    ))}
+
+    <script is:inline>
+      (() => {
+        try {
+          const stored = localStorage.getItem('theme');
+          document.documentElement.dataset.theme = stored === 'dark' ? 'dark' : 'light';
+        } catch {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+  </head>
+  <body data-route={route || 'home'}>
+    <a class="skip-link" href="#main-content">{content.common.skip}</a>
+    <Header lang={lang} route={route} />
+    <main id="main-content">
+      <slot />
+    </main>
+    <Footer lang={lang} />
+
+    <script is:inline>
+      (() => {
+        const root = document.documentElement;
+        const themeMeta = document.querySelector('[data-theme-color]');
+        const buttons = [...document.querySelectorAll('[data-theme-toggle]')];
+
+        const syncTheme = () => {
+          const isDark = root.dataset.theme === 'dark';
+          if (themeMeta) themeMeta.setAttribute('content', isDark ? '#101715' : '#f3f0e9');
+          buttons.forEach((button) => {
+            const label = isDark ? button.dataset.labelLight : button.dataset.labelDark;
+            if (label) {
+              button.setAttribute('aria-label', label);
+              button.setAttribute('title', label);
+            }
+            button.setAttribute('aria-pressed', String(isDark));
+          });
+        };
+
+        buttons.forEach((button) => {
+          button.addEventListener('click', () => {
+            const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+            root.dataset.theme = next;
+            try { localStorage.setItem('theme', next); } catch {}
+            syncTheme();
+          });
+        });
+
+        document.querySelectorAll('[data-mobile-menu] a').forEach((link) => {
+          link.addEventListener('click', () => {
+            const details = link.closest('details');
+            if (details) details.removeAttribute('open');
+          });
+        });
+
+        syncTheme();
+      })();
+    </script>
+  </body>
+</html>

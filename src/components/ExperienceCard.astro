@@ -1,0 +1,38 @@
+---
+import TagList from './TagList.astro';
+import Icon from './Icon.astro';
+
+interface Experience {
+  id: string;
+  company: string;
+  role: string;
+  period: string;
+  homeSummary: string;
+  technologies: string[];
+}
+
+interface Props {
+  experience: Experience;
+  href: string;
+  index: number;
+}
+
+const { experience, href, index } = Astro.props;
+---
+
+<article class="experience-card">
+  <div class="experience-card__index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</div>
+  <div class="experience-card__header">
+    <div>
+      <p class="experience-card__company">{experience.company}</p>
+      <h3>{experience.role}</h3>
+    </div>
+    <p class="experience-card__period">{experience.period}</p>
+  </div>
+  <p class="experience-card__summary">{experience.homeSummary}</p>
+  <TagList items={experience.technologies.slice(0, 6)} compact />
+  <a class="experience-card__link" href={`${href}#${experience.id}`} aria-label={`${experience.company}: ${experience.role}`}>
+    <span aria-hidden="true">→</span>
+  </a>
+  <Icon name="layers" size={28} class="experience-card__watermark" />
+</article>

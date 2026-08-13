@@ -1,0 +1,117 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ButtonLink from '../../../components/ButtonLink.astro';
+import Icon from '../../../components/Icon.astro';
+import PhoneMockup from '../../../components/PhoneMockup.astro';
+import SectionHeading from '../../../components/SectionHeading.astro';
+import TagList from '../../../components/TagList.astro';
+import { getContent, locales, site, type Locale } from '../../../data/content';
+import { localizedPath } from '../../../utils/paths';
+import { softwareApplicationSchema } from '../../../utils/schema';
+
+export function getStaticPaths() {
+  return locales.map((lang) => ({ params: { lang }, props: { lang } }));
+}
+
+const { lang } = Astro.props as { lang: Locale };
+const content = getContent(lang);
+const project = content.projects.find((item) => item.id === 'gymgoals')!;
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString() : Astro.url.toString();
+---
+
+<BaseLayout
+  lang={lang}
+  route="projects/gymgoals"
+  title={content.meta.gymgoalsTitle}
+  description={content.meta.gymgoalsDescription}
+  jsonLd={softwareApplicationSchema(lang, canonical)}
+>
+  <section class="case-hero">
+    <div class="shell case-hero__inner">
+      <div class="case-hero__copy">
+        <a class="back-link" href={localizedPath(lang, 'projects')}>
+          <span aria-hidden="true">←</span>{content.common.backToProjects}
+        </a>
+        <p class="eyebrow">{content.gymgoalsPage.kicker}</p>
+        <h1>{content.gymgoalsPage.title}</h1>
+        <p class="case-hero__lead">{content.gymgoalsPage.lead}</p>
+        <div class="case-hero__meta">
+          <span class="status-pill">{content.gymgoalsPage.status}</span>
+          <TagList items={project.technologies} compact />
+        </div>
+        <ButtonLink href={site.googlePlay} label={content.common.googlePlay} icon="arrow-up-right" external />
+      </div>
+      <div class="case-hero__visual">
+        <PhoneMockup locale={lang} caption={content.gymgoalsPage.conceptualPreview} />
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section section-block">
+    <div class="shell case-section__grid">
+      <SectionHeading
+        kicker={content.gymgoalsPage.originKicker}
+        title={content.gymgoalsPage.originTitle}
+        align="left"
+      />
+      <div class="prose-large">
+        {content.gymgoalsPage.originBody.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section case-section--tinted section-block">
+    <div class="shell case-section__grid">
+      <SectionHeading
+        kicker={content.gymgoalsPage.featuresKicker}
+        title={content.gymgoalsPage.featuresTitle}
+        align="left"
+      />
+      <ol class="feature-list">
+        {content.gymgoalsPage.features.map((feature, index) => (
+          <li>
+            <span>{String(index + 1).padStart(2, '0')}</span>
+            <p>{feature}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="case-section section-block">
+    <div class="shell case-section__grid">
+      <SectionHeading
+        kicker={content.gymgoalsPage.technicalKicker}
+        title={content.gymgoalsPage.technicalTitle}
+        align="left"
+      />
+      <div class="case-note-grid">
+        <article>
+          <Icon name="code" size={26} />
+          <p>{content.gymgoalsPage.technicalBody}</p>
+        </article>
+        <article>
+          <Icon name="database" size={26} />
+          <p>{content.gymgoalsPage.privacyNote}</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section case-section--closing section-block">
+    <div class="shell case-section__grid">
+      <SectionHeading
+        kicker={content.gymgoalsPage.learningKicker}
+        title={content.gymgoalsPage.learningTitle}
+        align="left"
+      />
+      <div class="prose-large">
+        <p>{content.gymgoalsPage.learningBody}</p>
+        <a class="text-link" href={site.googlePlay} target="_blank" rel="noreferrer noopener">
+          <span>{content.common.googlePlay}</span>
+          <Icon name="arrow-up-right" size={17} />
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ExperienceTimelineItem from '../../components/ExperienceTimelineItem.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionHeading from '../../components/SectionHeading.astro';
+import SkillGroups from '../../components/SkillGroups.astro';
+import TagList from '../../components/TagList.astro';
+import { getContent, locales, site, type Locale } from '../../data/content';
+import { personSchema } from '../../utils/schema';
+
+export function getStaticPaths() {
+  return locales.map((lang) => ({ params: { lang }, props: { lang } }));
+}
+
+const { lang } = Astro.props as { lang: Locale };
+const content = getContent(lang);
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString() : Astro.url.toString();
+---
+
+<BaseLayout
+  lang={lang}
+  route="experience"
+  title={content.meta.experienceTitle}
+  description={content.meta.experienceDescription}
+  jsonLd={personSchema(lang, canonical)}
+>
+  <PageHero
+    kicker={content.experiencePage.kicker}
+    title={content.experiencePage.title}
+    intro={content.experiencePage.intro}
+  >
+    <div slot="aside" class="page-hero__index-card">
+      <span>{content.experiences.length}</span>
+      <p>{lang === 'es' ? 'contextos profesionales' : 'professional contexts'}</p>
+      <small>{lang === 'es' ? '2021 — actualidad' : '2021 — present'}</small>
+    </div>
+  </PageHero>
+
+  <section class="timeline-section section-block" aria-label={content.experiencePage.timelineLabel}>
+    <div class="shell timeline">
+      {content.experiences.map((experience, index) => (
+        <ExperienceTimelineItem experience={experience} index={index} />
+      ))}
+    </div>
+  </section>
+
+  <section class="section-block stack-context">
+    <div class="shell">
+      <SectionHeading
+        kicker={content.experiencePage.stackKicker}
+        title={content.experiencePage.stackTitle}
+        body={content.experiencePage.stackBody}
+      />
+      <div class="core-stack-panel">
+        <p>{lang === 'es' ? 'Asociaciones principales' : 'Core associations'}</p>
+        <TagList items={content.skills.core} />
+      </div>
+      <SkillGroups groups={content.skills.groups} />
+    </div>
+  </section>
+
+  <section class="section-block education-section">
+    <div class="shell">
+      <SectionHeading
+        kicker={content.experiencePage.educationKicker}
+        title={content.experiencePage.educationTitle}
+        body={content.experiencePage.educationBody}
+      />
+      <article class="education-card">
+        <div class="education-card__year">{content.education.period}</div>
+        <div class="education-card__main">
+          <p>{content.education.institution}</p>
+          <h3>{content.education.degree}</h3>
+          <ul>
+            {content.education.highlights.map((highlight) => <li>{highlight}</li>)}
+          </ul>
+          {site.showAcademicDetails && (
+            <details class="academic-details">
+              <summary>{lang === 'es' ? 'Detalles académicos' : 'Academic details'}</summary>
+              <ul>{content.education.academicDetails.map((detail) => <li>{detail}</li>)}</ul>
+            </details>
+          )}
+        </div>
+        <div class="education-card__courses">
+          <p>{lang === 'es' ? 'Formación complementaria' : 'Additional learning'}</p>
+          <ul>{content.courses.map((course) => <li>{course}</li>)}</ul>
+        </div>
+      </article>
+    </div>
+  </section>
+</BaseLayout>

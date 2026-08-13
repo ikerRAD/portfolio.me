@@ -1,0 +1,81 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ButtonLink from '../../components/ButtonLink.astro';
+import PageHero from '../../components/PageHero.astro';
+import PhoneMockup from '../../components/PhoneMockup.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import SectionHeading from '../../components/SectionHeading.astro';
+import TagList from '../../components/TagList.astro';
+import { getContent, locales, site, type Locale } from '../../data/content';
+import { localizedPath } from '../../utils/paths';
+
+export function getStaticPaths() {
+  return locales.map((lang) => ({ params: { lang }, props: { lang } }));
+}
+
+const { lang } = Astro.props as { lang: Locale };
+const content = getContent(lang);
+const gymgoals = content.projects.find((project) => project.id === 'gymgoals')!;
+const experiments = content.projects.filter((project) => project.id !== 'gymgoals');
+---
+
+<BaseLayout
+  lang={lang}
+  route="projects"
+  title={content.meta.projectsTitle}
+  description={content.meta.projectsDescription}
+>
+  <PageHero
+    kicker={content.projectsPage.kicker}
+    title={content.projectsPage.title}
+    intro={content.projectsPage.intro}
+  >
+    <div slot="aside" class="page-hero__project-aside">
+      <span aria-hidden="true">↗</span>
+      <p>{lang === 'es' ? 'Aprender, publicar y mantener' : 'Learn, publish and maintain'}</p>
+    </div>
+  </PageHero>
+
+  <section class="section-block project-showcase">
+    <div class="shell">
+      <SectionHeading
+        kicker={content.projectsPage.featuredKicker}
+        title={content.projectsPage.featuredTitle}
+        body={content.projectsPage.featuredBody}
+      />
+
+      <article class="project-case-preview">
+        <div class="project-case-preview__visual">
+          <PhoneMockup locale={lang} caption={content.gymgoalsPage.conceptualPreview} />
+        </div>
+        <div class="project-case-preview__content">
+          <div class="project-feature__topline">
+            <span>{gymgoals.type}</span>
+            <span class="status-pill">{gymgoals.status}</span>
+          </div>
+          <h2>{gymgoals.name}</h2>
+          <p class="project-case-preview__lead">{gymgoals.summary}</p>
+          <p>{gymgoals.detail}</p>
+          <TagList items={gymgoals.technologies} />
+          <div class="project-feature__actions">
+            <ButtonLink href={localizedPath(lang, 'projects/gymgoals')} label={content.common.viewProject} />
+            <ButtonLink href={site.googlePlay} label={content.common.googlePlay} icon="arrow-up-right" variant="secondary" external />
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section-block experiments-section">
+    <div class="shell">
+      <SectionHeading
+        kicker={content.projectsPage.experimentsKicker}
+        title={content.projectsPage.experimentsTitle}
+        body={content.projectsPage.experimentsBody}
+      />
+      <div class="experiments-grid">
+        {experiments.map((project) => <ProjectCard project={project} />)}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,23 @@
+---
+interface Props {
+  locale: 'es' | 'en';
+}
+const { locale } = Astro.props;
+const label = locale === 'es'
+  ? 'Monograma editorial de Iker Pintado García'
+  : 'Editorial monogram for Iker Pintado García';
+---
+
+<div class="monogram-panel" role="img" aria-label={label}>
+  <div class="monogram-panel__grid" aria-hidden="true">
+    {Array.from({ length: 24 }).map((_, index) => <span style={`--i:${index}`} />)}
+  </div>
+  <div class="monogram-panel__orbit monogram-panel__orbit--one" aria-hidden="true"></div>
+  <div class="monogram-panel__orbit monogram-panel__orbit--two" aria-hidden="true"></div>
+  <div class="monogram-panel__mark">IPG</div>
+  <div class="monogram-panel__caption">
+    <span>Backend</span>
+    <span>Data</span>
+    <span>Product</span>
+  </div>
+</div>

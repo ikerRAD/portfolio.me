@@ -1,0 +1,41 @@
+---
+interface Props {
+  locale: 'es' | 'en';
+  caption?: string;
+}
+const { locale, caption } = Astro.props;
+const labels = locale === 'es'
+  ? { title: 'Entrenamiento A', streak: 'Racha', days: '12 días', start: 'Empezar', exercise: 'Ejercicios' }
+  : { title: 'Workout A', streak: 'Streak', days: '12 days', start: 'Start', exercise: 'Exercises' };
+---
+
+<figure class="phone-figure">
+  <div class="phone-mockup" role="img" aria-label={caption}>
+    <div class="phone-mockup__speaker"></div>
+    <div class="phone-mockup__screen">
+      <div class="phone-ui__topline">
+        <span>Gymgoals</span>
+        <span class="phone-ui__dot"></span>
+      </div>
+      <div class="phone-ui__streak">
+        <div>
+          <span>{labels.streak}</span>
+          <strong>{labels.days}</strong>
+        </div>
+        <div class="phone-ui__flame" aria-hidden="true">↟</div>
+      </div>
+      <div class="phone-ui__card">
+        <span class="phone-ui__label">{labels.exercise}</span>
+        <strong>{labels.title}</strong>
+        <div class="phone-ui__rows">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="phone-ui__button">{labels.start}</div>
+      </div>
+      <div class="phone-ui__nav" aria-hidden="true">
+        <span></span><span class="is-active"></span><span></span>
+      </div>
+    </div>
+  </div>
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>
