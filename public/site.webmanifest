@@ -1,12 +1,12 @@
 {
-  "name": "Iker Pintado García — Portfolio",
+  "name": "Iker Pintado García site",
   "short_name": "Iker Pintado",
-  "description": "Professional portfolio of Iker Pintado García.",
+  "description": "Professional site of Iker Pintado García.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f3f0e9",
-  "theme_color": "#17211f",
+  "background_color": "#f1f3ed",
+  "theme_color": "#1b3827",
   "icons": [
     {
       "src": "favicon.svg",
