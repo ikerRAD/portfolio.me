@@ -3,6 +3,7 @@ import { getContent, site, type Locale } from '../data/content';
 import { localizedPath, type RouteId } from '../utils/paths';
 import { resolveResume } from '../utils/resume';
 import Icon from './Icon.astro';
+import LanguageMenu from './LanguageMenu.astro';
 
 interface Props {
   lang: Locale;
@@ -25,11 +26,11 @@ const activeRoute = route.startsWith('projects') ? 'projects' : route;
 <header class="site-header">
   <div class="shell site-header__inner">
     <a class="brand" href={localizedPath(lang)} aria-label={`${site.name} — ${content.nav.home}`}>
-      <span class="brand__mark" aria-hidden="true">IPG</span>
+      <img src="/favicon.svg" alt="" class="brand__logo" />
       <span class="brand__name">{site.name}</span>
     </a>
 
-    <nav class="desktop-nav" aria-label={lang === 'es' ? 'Navegación principal' : 'Primary navigation'}>
+    <nav class="desktop-nav" aria-label={content.common.primaryNavigation}>
       {navItems.map((item) => (
         <a
           href={localizedPath(lang, item.id)}
@@ -42,21 +43,7 @@ const activeRoute = route.startsWith('projects') ? 'projects' : route;
     </nav>
 
     <div class="site-header__actions">
-      <div class="language-switch" aria-label={content.common.language}>
-        <a
-          href={localizedPath('es', route)}
-          lang="es"
-          class:list={[lang === 'es' && 'is-active']}
-          aria-current={lang === 'es' ? 'page' : undefined}
-        >ES</a>
-        <span aria-hidden="true">/</span>
-        <a
-          href={localizedPath('en', route)}
-          lang="en"
-          class:list={[lang === 'en' && 'is-active']}
-          aria-current={lang === 'en' ? 'page' : undefined}
-        >EN</a>
-      </div>
+      <LanguageMenu lang={lang} route={route} label={content.common.language} />
 
       <button
         class="icon-button theme-toggle"
@@ -71,8 +58,13 @@ const activeRoute = route.startsWith('projects') ? 'projects' : route;
         <Icon name="sun" size={18} class="theme-toggle__sun" />
       </button>
 
-      <a class="icon-button header-linkedin" href={site.linkedin} target="_blank" rel="noreferrer noopener" aria-label={content.common.linkedin}>
-        <Icon name="linkedin" size={19} />
+      <a
+          class="icon-button header-linkedin"
+          href={site.linkedin} target="_blank"
+          rel="noreferrer noopener"
+          aria-label={content.common.linkedin}
+      >
+        <Icon name="linkedin" size={18} />
       </a>
 
       <a class="header-cv" href={resume.href} download>
@@ -86,7 +78,7 @@ const activeRoute = route.startsWith('projects') ? 'projects' : route;
         <Icon name="menu" size={22} />
       </summary>
       <div class="mobile-menu__panel">
-        <nav aria-label={lang === 'es' ? 'Navegación móvil' : 'Mobile navigation'}>
+        <nav aria-label={content.common.mobileNavigation}>
           {navItems.map((item) => (
             <a
               href={localizedPath(lang, item.id)}
@@ -103,11 +95,7 @@ const activeRoute = route.startsWith('projects') ? 'projects' : route;
           <a href={site.linkedin} target="_blank" rel="noreferrer noopener"><Icon name="linkedin" size={17} />{content.common.linkedin}</a>
         </div>
         <div class="mobile-menu__bottom">
-          <div class="language-switch" aria-label={content.common.language}>
-            <a href={localizedPath('es', route)} class:list={[lang === 'es' && 'is-active']}>ES</a>
-            <span>/</span>
-            <a href={localizedPath('en', route)} class:list={[lang === 'en' && 'is-active']}>EN</a>
-          </div>
+          <LanguageMenu lang={lang} route={route} label={content.common.language} placement="mobile" />
           <button
             class="icon-button theme-toggle"
             type="button"
