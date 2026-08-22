@@ -1,41 +1,93 @@
 ---
 interface Props {
-  locale: 'es' | 'en';
   caption?: string;
 }
-const { locale, caption } = Astro.props;
-const labels = locale === 'es'
-  ? { title: 'Entrenamiento A', streak: 'Racha', days: '12 días', start: 'Empezar', exercise: 'Ejercicios' }
-  : { title: 'Workout A', streak: 'Streak', days: '12 days', start: 'Start', exercise: 'Exercises' };
+
+const { caption } = Astro.props;
 ---
 
 <figure class="phone-figure">
-  <div class="phone-mockup" role="img" aria-label={caption}>
-    <div class="phone-mockup__speaker"></div>
+  <div class="phone-mockup" role="img" aria-label={caption ?? 'Gymgoals app preview'}>
+    <div class="phone-mockup__speaker" aria-hidden="true"></div>
+
     <div class="phone-mockup__screen">
-      <div class="phone-ui__topline">
-        <span>Gymgoals</span>
-        <span class="phone-ui__dot"></span>
+      <div class="phone-ui__appbar">
+        <strong>Gymgoals</strong>
+
+        <svg
+            class="phone-ui__share"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+        >
+          <circle cx="18" cy="5" r="2.5" />
+          <circle cx="6" cy="12" r="2.5" />
+          <circle cx="18" cy="19" r="2.5" />
+          <path d="M8.2 10.8 15.8 6.3M8.2 13.2l7.6 4.5" />
+        </svg>
       </div>
-      <div class="phone-ui__streak">
-        <div>
-          <span>{labels.streak}</span>
-          <strong>{labels.days}</strong>
+
+      <div class="phone-ui__tabs" aria-hidden="true">
+        <span class="is-active">Home</span>
+        <span>Training</span>
+      </div>
+
+      <div class="phone-ui__stats-section">
+        <div class="phone-ui__stats">
+          <div class="phone-ui__stat">
+            <span>Streak</span>
+            <strong>7</strong>
+          </div>
+
+          <div class="phone-ui__stat">
+            <span>Record</span>
+            <strong>42</strong>
+          </div>
         </div>
-        <div class="phone-ui__flame" aria-hidden="true">↟</div>
       </div>
-      <div class="phone-ui__card">
-        <span class="phone-ui__label">{labels.exercise}</span>
-        <strong>{labels.title}</strong>
-        <div class="phone-ui__rows">
-          <span></span><span></span><span></span>
-        </div>
-        <div class="phone-ui__button">{labels.start}</div>
-      </div>
-      <div class="phone-ui__nav" aria-hidden="true">
-        <span></span><span class="is-active"></span><span></span>
+
+      <div class="phone-ui__exercise-list" aria-hidden="true">
+        <article class="phone-ui__exercise">
+          <div class="phone-ui__skeleton">
+            <span></span>
+            <span></span>
+          </div>
+          <div class="phone-ui__done">Done</div>
+        </article>
+
+        <article class="phone-ui__exercise">
+          <div class="phone-ui__skeleton">
+            <span></span>
+            <span></span>
+          </div>
+          <div class="phone-ui__done">Done</div>
+        </article>
+
+        <article class="phone-ui__exercise">
+          <div class="phone-ui__skeleton">
+            <span></span>
+            <span></span>
+          </div>
+          <div class="phone-ui__done">Done</div>
+        </article>
+
+        <article class="phone-ui__exercise">
+          <div class="phone-ui__skeleton">
+            <span></span>
+            <span></span>
+          </div>
+          <div class="phone-ui__done">Done</div>
+        </article>
+
+        <article class="phone-ui__exercise">
+          <div class="phone-ui__skeleton">
+            <span></span>
+            <span></span>
+          </div>
+          <div class="phone-ui__done">Done</div>
+        </article>
       </div>
     </div>
   </div>
+
   {caption && <figcaption>{caption}</figcaption>}
 </figure>

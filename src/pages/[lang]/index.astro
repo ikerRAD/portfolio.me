@@ -3,7 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ButtonLink from '../../components/ButtonLink.astro';
 import ExperienceCard from '../../components/ExperienceCard.astro';
 import Icon from '../../components/Icon.astro';
-import MonogramPanel from '../../components/MonogramPanel.astro';
+import ProfilePanel from '../../components/ProfilePanel.astro';
 import PhoneMockup from '../../components/PhoneMockup.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 import SectionHeading from '../../components/SectionHeading.astro';
@@ -46,18 +46,18 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
         <p class="hero__leadership">{content.home.leadership}</p>
         <div class="hero__actions">
           <ButtonLink href={resume.href} label={content.common.downloadCv} icon="download" download />
-          <ButtonLink href={site.linkedin} label={content.common.linkedin} icon="linkedin" variant="secondary" external />
+          <ButtonLink href={site.linkedin} label={content.common.linkedin} icon="linkedin" variant="linkedin" external />
         </div>
         <p class="hero__availability"><span aria-hidden="true"></span>{content.home.availability}</p>
       </div>
 
       <div class="hero__visual">
-        <MonogramPanel locale={lang} />
+        <ProfilePanel locale={lang} visual={content.home.visual} />
       </div>
     </div>
 
     <div class="shell hero__stack">
-      <span>{lang === 'es' ? 'En contexto' : 'In context'}</span>
+      <span>{content.home.contextLabel}</span>
       <TagList items={content.skills.core} compact />
     </div>
   </section>
@@ -134,7 +134,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
 
       <div class="project-feature">
         <div class="project-feature__visual">
-          <PhoneMockup locale={lang} caption={content.gymgoalsPage.conceptualPreview} />
+          <PhoneMockup caption={content.gymgoalsPage.conceptualPreview} />
         </div>
         <div class="project-feature__copy">
           <div class="project-feature__topline">
@@ -174,18 +174,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
           </article>
         ))}
       </div>
-    </div>
-  </section>
-
-  <section class="about-preview section-block">
-    <div class="shell about-preview__inner">
-      <div class="about-preview__pixel" aria-hidden="true">
-        {Array.from({ length: 25 }).map((_, index) => <span class:list={[index % 3 === 0 && 'is-filled']} />)}
-      </div>
-      <div class="about-preview__copy">
-        <p class="eyebrow">{content.home.aboutKicker}</p>
-        <h2>{content.home.aboutTitle}</h2>
-        <p>{content.home.aboutBody}</p>
+      <div class="principles-footer">
         <a class="text-link" href={localizedPath(lang, 'about')}>
           <span>{content.home.aboutLink}</span>
           <Icon name="arrow-right" size={17} />
@@ -193,4 +182,5 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
       </div>
     </div>
   </section>
+
 </BaseLayout>

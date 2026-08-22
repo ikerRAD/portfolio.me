@@ -294,6 +294,26 @@ a {
   color: var(--text);
 }
 
+.button-link--linkedin {
+  border-color: color-mix(in srgb, #0a66c2 35%, transparent);
+  background: color-mix(in srgb, #0a66c2 10%, transparent);
+  color: #0a66c2;
+}
+
+.button-link--linkedin svg {
+  stroke-width: 2.8;
+}
+
+.button-link--linkedin:hover {
+  border-color: #0a66c2;
+  background: #0a66c2;
+  color: #fff;
+}
+
+.button-link--linkedin:hover svg {
+  stroke-width: 3.2;
+}
+
 .tag-list {
   display: flex;
   flex-wrap: wrap;
@@ -784,7 +804,7 @@ a {
 
 .profile-panel {
   position: relative;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 0.75;
   min-height: 31rem;
   overflow: hidden;
   border: 1px solid color-mix(in srgb, var(--hero-panel) 74%, var(--border));
@@ -809,19 +829,6 @@ a {
   content: "";
 }
 
-.profile-panel::after {
-  position: absolute;
-  z-index: -1;
-  right: 12%;
-  bottom: -7%;
-  width: 52%;
-  height: 31%;
-  border-radius: 50% 50% 0 0;
-  background: color-mix(in srgb, var(--warm) 34%, transparent);
-  content: "";
-  transform: rotate(-9deg);
-}
-
 .profile-panel__topline {
   position: absolute;
   top: 1.5rem;
@@ -830,7 +837,6 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
   color: var(--hero-panel-muted);
   font-family: var(--font-mono);
   font-size: 0.66rem;
@@ -840,12 +846,12 @@ a {
 }
 
 .profile-panel__topline span:first-child {
-  max-width: 19ch;
+  max-width: 45ch;
 }
 
 .profile-panel__words {
   position: absolute;
-  top: 24%;
+  top: 16%;
   right: 1.4rem;
   left: 1.45rem;
   display: grid;
@@ -860,10 +866,11 @@ a {
   font-weight: 500;
   letter-spacing: -0.065em;
   line-height: 0.88;
+  margin-bottom: 2.15rem;
 }
 
 .profile-panel__words span:nth-child(2) {
-  margin-left: 13%;
+  margin-left: 21%;
   color: color-mix(in srgb, var(--hero-panel-text) 78%, var(--hero-panel-muted));
   font-size: clamp(2.55rem, 5.8vw, 4.8rem);
 }
@@ -873,27 +880,6 @@ a {
   margin-left: 4%;
   color: var(--hero-panel-muted);
   font-size: clamp(2.65rem, 5.8vw, 4.95rem);
-}
-
-.profile-panel__flow {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  color: color-mix(in srgb, var(--hero-panel-text) 58%, transparent);
-  pointer-events: none;
-}
-
-.profile-panel__flow path {
-  stroke: currentColor;
-  stroke-width: 1.5;
-  vector-effect: non-scaling-stroke;
-}
-
-.profile-panel__flow circle {
-  fill: var(--warm);
-  stroke: var(--hero-panel-deep);
-  stroke-width: 5;
 }
 
 .profile-panel__caption {
@@ -921,10 +907,10 @@ a {
 }
 
 .hero__stack {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  align-items: start;
-  gap: 1.3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
   margin-top: clamp(3.5rem, 7vw, 6rem);
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
@@ -932,14 +918,7 @@ a {
 }
 
 .hero__stack > span {
-  padding-top: 0.38rem;
-  color: var(--muted-2);
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  white-space: nowrap;
+  margin-bottom: 0;
 }
 
 /* Current work */
@@ -1428,127 +1407,219 @@ a {
   padding: 2.6rem 1.1rem 1rem;
 }
 
-.phone-ui__topline {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 1.6rem;
-  font-size: 0.78rem;
-  font-weight: 850;
+/* Phone mockup */
+.phone-figure {
+  --gym-green: #4f7728;
+  --gym-green-dark: #3e621f;
+  --gym-green-line: #8aa46e;
+
+  width: min(100%, 21rem);
+  margin: 0;
 }
 
-.phone-ui__dot {
-  width: 0.55rem;
-  height: 0.55rem;
-  border-radius: 50%;
-  background: #3d7450;
-}
-
-.phone-ui__streak {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  border-radius: 1.2rem;
-  background: #214c32;
-  color: #f9f6ef;
-  padding: 1.05rem;
-}
-
-.phone-ui__streak span {
-  display: block;
-  color: #c0d7c5;
-  font-size: 0.62rem;
-  font-weight: 700;
-  text-transform: uppercase;
-}
-
-.phone-ui__streak strong {
-  display: block;
-  margin-top: 0.2rem;
-  font-size: 1.22rem;
-}
-
-.phone-ui__flame {
-  display: grid;
-  place-items: center;
-  width: 2.7rem;
-  height: 2.7rem;
-  border-radius: 50%;
-  background: #d59a55;
-  color: #214c32;
-  font-size: 1.4rem;
-  font-weight: 900;
-}
-
-.phone-ui__card {
+.phone-figure figcaption {
   margin-top: 1rem;
-  border: 1px solid #d9d5cb;
-  border-radius: 1.2rem;
-  background: #fffdf8;
-  padding: 1.05rem;
-}
-
-.phone-ui__label {
-  color: #7b837f;
-  font-size: 0.58rem;
-  font-weight: 800;
-  text-transform: uppercase;
-}
-
-.phone-ui__card strong {
-  display: block;
-  margin: 0.25rem 0 0.85rem;
-  font-size: 1.02rem;
-}
-
-.phone-ui__rows {
-  display: grid;
-  gap: 0.45rem;
-}
-
-.phone-ui__rows span {
-  display: block;
-  height: 0.45rem;
-  border-radius: 999px;
-  background: #dedad1;
-}
-
-.phone-ui__rows span:nth-child(2) {
-  width: 74%;
-}
-
-.phone-ui__rows span:nth-child(3) {
-  width: 88%;
-}
-
-.phone-ui__button {
-  margin-top: 1.1rem;
-  border-radius: 999px;
-  background: #3d7450;
-  color: #ffffff;
-  padding: 0.7rem;
-  font-size: 0.66rem;
-  font-weight: 850;
+  color: var(--muted-2);
+  font-size: 0.68rem;
+  line-height: 1.45;
   text-align: center;
 }
 
-.phone-ui__nav {
+.phone-mockup {
+  position: relative;
+  aspect-ratio: 9 / 18.5;
+  width: 100%;
+  overflow: hidden;
+  border: 0.65rem solid #111;
+  border-radius: 2.8rem;
+  background: #111;
+  box-shadow: 0 2rem 4rem rgba(23, 33, 31, 0.2);
+  padding: 0.2rem;
+}
+
+.phone-mockup__speaker {
+  position: absolute;
+  z-index: 3;
+  top: 0.75rem;
+  left: 50%;
+  width: 4rem;
+  height: 0.75rem;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: #090909;
+}
+
+.phone-mockup__screen {
   display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 2rem;
+  background: #fff;
+  color: #202420;
+
+  /* Important: no padding here.
+     The green header reaches the very top of the screen. */
+  padding: 0;
+}
+
+
+/* App header */
+.phone-ui__appbar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  min-height: 4.5rem;
+  background: var(--gym-green);
+  color: #fff;
+  padding: 2rem 0.95rem 0.9rem;
+}
+
+.phone-ui__share {
+  width: 1.35rem;
+  height: 1.35rem;
+  fill: #fff;
+  stroke: #fff;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+}
+
+.phone-ui__appbar strong {
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+
+/* Tabs */
+.phone-ui__tabs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-bottom: 1px solid #d7ddd4;
+  background: #fff;
+}
+
+.phone-ui__tabs span {
+  position: relative;
+  padding: 0.8rem 0.4rem;
+  color: #646b63;
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.phone-ui__tabs span.is-active {
+  color: var(--gym-green-dark);
+}
+
+.phone-ui__tabs span.is-active::after {
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  background: var(--gym-green);
+  content: "";
+}
+
+
+/* Streak / Record */
+.phone-ui__stats-section {
+  border-bottom: 1px solid var(--gym-green-line);
+  padding: 0.65rem 0 0.7rem;
+}
+
+.phone-ui__stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  width: 58%;
+  margin-inline: auto;
+}
+
+.phone-ui__stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
-  gap: 1.2rem;
-  margin-top: auto;
-  padding-top: 1rem;
+  text-align: center;
 }
 
-.phone-ui__nav span {
-  width: 0.65rem;
-  height: 0.65rem;
-  border-radius: 50%;
-  background: #c7c4bb;
+.phone-ui__stat span {
+  margin-bottom: 0.15rem;
+  color: #666d65;
+  font-size: 0.58rem;
 }
 
-.phone-ui__nav span.is-active {
-  background: #3d7450;
+.phone-ui__stat strong {
+  color: #202420;
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+
+/* Mocked exercises */
+.phone-ui__exercise-list {
+  display: grid;
+  padding-inline: 0.9rem;
+}
+
+.phone-ui__exercise {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  min-height: 4.8rem;
+  border-bottom: 1px solid #ced4cc;
+  padding-block: 0.8rem;
+}
+
+.phone-ui__skeleton {
+  display: grid;
+  gap: 0.42rem;
+  min-width: 0;
+}
+
+.phone-ui__skeleton span {
+  display: block;
+  height: 0.38rem;
+  border-radius: 999px;
+  background: #deded7;
+}
+
+.phone-ui__skeleton span:first-child {
+  width: 88%;
+}
+
+.phone-ui__skeleton span:last-child {
+  width: 58%;
+}
+
+.phone-ui__exercise:nth-child(2) .phone-ui__skeleton span:first-child {
+  width: 72%;
+}
+
+.phone-ui__exercise:nth-child(2) .phone-ui__skeleton span:last-child {
+  width: 48%;
+}
+
+.phone-ui__exercise:nth-child(3) .phone-ui__skeleton span:first-child {
+  width: 82%;
+}
+
+.phone-ui__exercise:nth-child(3) .phone-ui__skeleton span:last-child {
+  width: 63%;
+}
+
+.phone-ui__done {
+  min-width: 3.7rem;
+  border-radius: 0.35rem;
+  background: var(--gym-green-dark);
+  color: #fff;
+  padding: 0.52rem 0.6rem;
+  font-size: 0.58rem;
+  font-weight: 800;
+  line-height: 1;
+  text-align: center;
 }
 
 /* Principles and about preview */
@@ -1593,47 +1664,10 @@ a {
   font-size: 0.88rem;
 }
 
-.about-preview__inner {
-  display: grid;
-  grid-template-columns: minmax(260px, 0.7fr) minmax(0, 1.3fr);
-  align-items: center;
-  gap: clamp(3rem, 10vw, 9rem);
-}
-
-.about-preview__pixel {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 0.45rem;
-  width: min(100%, 22rem);
-  transform: rotate(-4deg);
-}
-
-.about-preview__pixel span {
-  aspect-ratio: 1;
-  border: 1px solid var(--border);
-  background: var(--surface-strong);
-}
-
-.about-preview__pixel span.is-filled {
-  background: var(--accent);
-  border-color: var(--accent);
-}
-
-.about-preview__copy h2 {
-  max-width: 12ch;
-  margin-bottom: 1.2rem;
-  font-size: clamp(2.7rem, 5.3vw, 5rem);
-  line-height: 0.98;
-}
-
-.about-preview__copy > p:not(.eyebrow) {
-  max-width: 42rem;
-  color: var(--muted);
-  font-size: 1rem;
-}
-
-.about-preview__copy .text-link {
-  margin-top: 1rem;
+.principles-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
 }
 
 /* Page hero */
@@ -2742,10 +2776,6 @@ a {
   .hero__actions .button-link,
   .project-feature__actions .button-link {
     width: 100%;
-  }
-
-  .hero__stack {
-    grid-template-columns: 1fr;
   }
 
   .profile-panel {

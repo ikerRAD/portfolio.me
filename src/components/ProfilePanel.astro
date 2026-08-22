@@ -1,0 +1,38 @@
+---
+import { site, type Locale } from '../data/content';
+import { withBase } from '../utils/paths';
+
+interface VisualContent {
+  eyebrow: string;
+  lines: string[];
+  caption: string;
+  alt: string;
+}
+
+interface Props {
+  locale: Locale;
+  visual: VisualContent;
+}
+
+const { locale, visual } = Astro.props;
+const portraitSrc = site.portrait.src ? withBase(site.portrait.src) : null;
+const portraitAlt = site.portrait.alt[locale as keyof typeof site.portrait.alt]
+  ?? site.portrait.alt[site.defaultLocale as keyof typeof site.portrait.alt]
+  ?? visual.alt;
+---
+
+<div class:list={['profile-panel', portraitSrc && 'profile-panel--portrait']} role="img" aria-label={portraitSrc ? portraitAlt : visual.alt}>
+  {portraitSrc ? (
+    <img class="profile-panel__portrait" src={portraitSrc} alt={portraitAlt} loading="eager" fetchpriority="high" />
+  ) : (
+    <>
+      <div class="profile-panel__topline" aria-hidden="true">
+        <span>{visual.eyebrow}</span>
+      </div>
+      <div class="profile-panel__words" aria-hidden="true">
+        {visual.lines.map((line) => <span>{line}</span>)}
+      </div>
+      <div class="profile-panel__caption" aria-hidden="true">{visual.caption}</div>
+    </>
+  )}
+</div>
