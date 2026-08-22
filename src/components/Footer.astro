@@ -1,7 +1,6 @@
 ---
 import { getContent, site, type Locale } from '../data/content';
 import { formatProfileDate } from '../utils/date';
-import { localizedPath } from '../utils/paths';
 import Icon from './Icon.astro';
 
 interface Props {
@@ -11,36 +10,60 @@ interface Props {
 const { lang } = Astro.props;
 const content = getContent(lang);
 const updated = formatProfileDate(site.profileUpdated, lang);
+const emailHref = `mailto:${site.email}`;
 ---
 
 <footer class="site-footer">
   <div class="shell">
     <div class="site-footer__cta">
       <div>
-        <p class="eyebrow">{lang === 'es' ? 'Contacto' : 'Contact'}</p>
-        <h2>{lang === 'es' ? '¿Te interesa cómo pienso y construyo?' : 'Interested in how I think and build?'}</h2>
+        <h2>{content.footer.title}</h2>
       </div>
-      <a class="footer-linkedin" href={site.linkedin} target="_blank" rel="noreferrer noopener">
-        <span>{content.common.linkedin}</span>
-        <Icon name="arrow-up-right" size={20} />
-      </a>
+
+      <div class="site-footer__contacts">
+        <a
+            class="footer-contact"
+            href={site.linkedin}
+            target="_blank"
+            rel="noreferrer noopener"
+        >
+          <span>{content.common.linkedin}</span>
+          <Icon name="arrow-up-right" size={20} />
+        </a>
+
+        <div class="footer-email-group">
+          <a
+              class="footer-contact"
+              href={emailHref}
+          >
+            <span>{content.common.email}</span>
+            <Icon name="arrow-up-right" size={20} />
+          </a>
+
+          <button
+              class="footer-copy-email"
+              type="button"
+              data-email={site.email}
+              aria-label={content.common.emailCopyLabel}
+              title={content.common.emailCopy}
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="8" y="8" width="11" height="11" rx="2" />
+              <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" />
+            </svg>
+          </button>
+        </div>
+      </div>
     </div>
 
     <div class="site-footer__bottom">
       <div class="site-footer__identity">
-        <span class="brand__mark" aria-hidden="true">IPG</span>
+        <span class="brand__line brand__line--footer" aria-hidden="true"></span>
         <div>
           <strong>{site.name}</strong>
           <span>{content.home.role} · {content.home.specialty}</span>
         </div>
       </div>
-      <nav aria-label={lang === 'es' ? 'Navegación secundaria' : 'Secondary navigation'}>
-        <a href={localizedPath(lang)}>{content.nav.home}</a>
-        <a href={localizedPath(lang, 'experience')}>{content.nav.experience}</a>
-        <a href={localizedPath(lang, 'projects')}>{content.nav.projects}</a>
-        <a href={localizedPath(lang, 'about')}>{content.nav.about}</a>
-        <a href={localizedPath(lang, 'cv')}>{content.nav.cv}</a>
-      </nav>
       <div class="site-footer__meta">
         <span>{content.common.lastUpdated}: {updated}</span>
         <span>© {new Date().getFullYear()} {site.shortName}</span>
@@ -48,3 +71,20 @@ const updated = formatProfileDate(site.profileUpdated, lang);
     </div>
   </div>
 </footer>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.footer-copy-email').forEach((button) => {
+    button.addEventListener('click', async () => {
+      const email = button.dataset.email;
+      if (!email) return;
+
+      await navigator.clipboard.writeText(email);
+
+      button.classList.add('is-copied');
+
+      window.setTimeout(() => {
+        button.classList.remove('is-copied');
+      }, 1200);
+    });
+  });
+</script>
