@@ -947,7 +947,7 @@ a {
   max-width: 12ch;
   margin-bottom: 1.6rem;
   font-size: clamp(2.7rem, 5vw, 4.8rem);
-  line-height: 0.98;
+  line-height: 1.02;
 }
 
 .current-work__intro > p:last-child {
@@ -1011,7 +1011,7 @@ a {
   max-width: 14ch;
   margin-bottom: 0;
   font-size: clamp(2.65rem, 5.6vw, 5.1rem);
-  line-height: 0.98;
+  line-height: 1.02;
 }
 
 .section-heading__aside {
@@ -1687,7 +1687,7 @@ a {
   max-width: 18ch;
   margin-bottom: 0;
   font-size: clamp(2.65rem, 5.6vw, 5.1rem);
-  line-height: 0.98;
+  line-height: 1.02;
 }
 
 .page-hero__aside {

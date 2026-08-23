@@ -32,7 +32,7 @@ const experiments = content.projects.filter((project) => project.id !== 'gymgoal
   >
     <div slot="aside" class="page-hero__project-aside">
       <span aria-hidden="true">↗</span>
-      <p>{lang === 'es' ? 'Aprender, publicar y mantener' : 'Learn, publish and maintain'}</p>
+      <p>{content.projectsPage.asideLabel}</p>
     </div>
   </PageHero>
 
@@ -46,7 +46,7 @@ const experiments = content.projects.filter((project) => project.id !== 'gymgoal
 
       <article class="project-case-preview">
         <div class="project-case-preview__visual">
-          <PhoneMockup locale={lang} caption={content.gymgoalsPage.conceptualPreview} />
+          <PhoneMockup caption={content.gymgoalsPage.conceptualPreview} />
         </div>
         <div class="project-case-preview__content">
           <div class="project-feature__topline">
