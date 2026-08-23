@@ -26,7 +26,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
   description={content.meta.gymgoalsDescription}
   jsonLd={softwareApplicationSchema(lang, canonical)}
 >
-  <section class="case-hero">
+  <section class="case-hero case-hero--gymgoals">
     <div class="shell case-hero__inner">
       <div class="case-hero__copy">
         <a class="back-link" href={localizedPath(lang, 'projects')}>
@@ -42,7 +42,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
         <ButtonLink href={site.googlePlay} label={content.common.googlePlay} icon="arrow-up-right" external />
       </div>
       <div class="case-hero__visual">
-        <PhoneMockup labels={content.gymgoalsPage.mockup} caption={content.gymgoalsPage.conceptualPreview} />
+        <PhoneMockup caption={content.gymgoalsPage.conceptualPreview} />
       </div>
     </div>
   </section>
@@ -98,7 +98,61 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
     </div>
   </section>
 
-  <section class="case-section case-section--closing section-block">
+  <section class="case-section case-section--closing case-section--gymgoals-learning section-block">
+    <svg
+        class="gymgoals-weight-bg"
+        viewBox="0 0 720 460"
+        aria-hidden="true"
+    >
+      <!-- Círculos editoriales de apoyo -->
+      <circle
+          cx="510"
+          cy="230"
+          r="185"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          opacity=".28"
+      />
+
+      <circle
+          cx="510"
+          cy="230"
+          r="132"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          opacity=".16"
+      />
+
+      <!-- Pequeña retícula -->
+      <g fill="currentColor" opacity=".32">
+        <circle cx="112" cy="108" r="4" />
+        <circle cx="140" cy="108" r="4" />
+        <circle cx="168" cy="108" r="4" />
+
+        <circle cx="112" cy="136" r="4" />
+        <circle cx="140" cy="136" r="4" />
+        <circle cx="168" cy="136" r="4" />
+
+        <circle cx="112" cy="164" r="4" />
+        <circle cx="140" cy="164" r="4" />
+        <circle cx="168" cy="164" r="4" />
+      </g>
+
+      <!-- Mancuerna -->
+      <g transform="rotate(-12 360 240)" fill="currentColor">
+        <rect x="205" y="228" width="310" height="24" rx="12" />
+
+        <rect x="169" y="184" width="28" height="112" rx="14" />
+        <rect x="131" y="162" width="27" height="156" rx="13.5" />
+        <rect x="99" y="194" width="23" height="92" rx="11.5" />
+
+        <rect x="523" y="184" width="28" height="112" rx="14" />
+        <rect x="562" y="162" width="27" height="156" rx="13.5" />
+        <rect x="599" y="194" width="23" height="92" rx="11.5" />
+      </g>
+    </svg>
     <div class="shell case-section__grid">
       <SectionHeading
         kicker={content.gymgoalsPage.learningKicker}
