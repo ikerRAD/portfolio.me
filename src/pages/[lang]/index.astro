@@ -158,6 +158,25 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
     </div>
   </section>
 
+  <section class="languages-section section-block">
+    <div class="shell">
+      <SectionHeading
+          kicker={content.home.languagesKicker}
+          title={content.home.languagesTitle}
+      />
+
+      <div class="language-cards">
+        {content.home.languages.map((language) => (
+            <article>
+              <Icon name="languages" size={22} />
+              <h3>{language.name}</h3>
+              <p>{language.level}</p>
+            </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <section class="section-block principles-section">
     <div class="shell">
       <SectionHeading
@@ -173,12 +192,6 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
             <p>{principle.text}</p>
           </article>
         ))}
-      </div>
-      <div class="principles-footer">
-        <a class="text-link" href={localizedPath(lang, 'about')}>
-          <span>{content.home.aboutLink}</span>
-          <Icon name="arrow-right" size={17} />
-        </a>
       </div>
     </div>
   </section>

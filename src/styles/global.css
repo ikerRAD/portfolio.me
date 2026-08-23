@@ -2211,46 +2211,6 @@ a {
   color: var(--muted);
 }
 
-/* About */
-.about-quote {
-  position: relative;
-  margin: 0;
-  border-left: 1px solid var(--border);
-  padding-left: clamp(1.5rem, 4vw, 3rem);
-}
-
-.about-quote > span {
-  position: absolute;
-  top: -2rem;
-  left: clamp(1.3rem, 3vw, 2.3rem);
-  color: var(--accent-soft);
-  font-family: var(--font-display);
-  font-size: 7rem;
-  line-height: 1;
-}
-
-.about-quote p {
-  position: relative;
-  margin: 0;
-  color: var(--text-soft);
-  font-family: var(--font-display);
-  font-size: clamp(1.3rem, 2.5vw, 1.85rem);
-  font-style: italic;
-  line-height: 1.35;
-}
-
-.principles-grid--about .principle-card {
-  min-height: 20rem;
-}
-
-.principle-card--large .principle-card__number {
-  margin-bottom: 5rem;
-}
-
-.leadership-section {
-  background: var(--surface-subtle);
-}
-
 .editorial-split h2 {
   max-width: 12ch;
   margin-bottom: 0;
@@ -2258,72 +2218,8 @@ a {
   line-height: 0.98;
 }
 
-.outside-card {
-  display: grid;
-  grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.2fr);
-  align-items: stretch;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  background: var(--surface-strong);
-}
-
-.outside-card__visual {
-  display: grid;
-  align-content: center;
-  justify-items: center;
-  min-height: 30rem;
-  background: var(--panel-dark);
-  padding: 2rem;
-}
-
-.pixel-cluster {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  gap: 0.35rem;
-  width: min(100%, 19rem);
-  transform: rotate(-3deg);
-}
-
-.pixel-cluster span {
-  aspect-ratio: 1;
-  border: 1px solid rgba(245, 241, 232, 0.2);
-}
-
-.pixel-cluster span.is-on {
-  background: #8fbe98;
-  border-color: #8fbe98;
-}
-
-.outside-card__labels {
-  display: flex;
-  gap: 1rem;
-  margin-top: 2rem;
-  color: var(--panel-dark-muted);
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.outside-card__copy {
-  align-self: center;
-  padding: clamp(2rem, 6vw, 5rem);
-}
-
-.outside-card__copy h2 {
-  max-width: 12ch;
-  margin-bottom: 1.3rem;
-  font-size: clamp(2.6rem, 5vw, 4.8rem);
-  line-height: 0.98;
-}
-
-.outside-card__copy > p:not(.eyebrow) {
-  color: var(--muted);
-}
-
 .languages-section {
-  border-top: 1px solid var(--border);
+  background: var(--surface-strong);
 }
 
 .language-cards {
