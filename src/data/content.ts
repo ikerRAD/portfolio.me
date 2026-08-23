@@ -47,10 +47,6 @@ export const site = siteConfig as SiteConfig;
 export const localeOptions = site.locales;
 export const locales = localeOptions.map(({ code }) => code);
 
-export function isLocale(value: string | undefined): value is Locale {
-  return Boolean(value && locales.includes(value));
-}
-
 export function getLocaleConfig(locale: Locale): LocaleConfig {
   const configured = localeOptions.find(({ code }) => code === locale);
   if (configured) return configured;

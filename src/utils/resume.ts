@@ -1,4 +1,4 @@
-import resumes from '../data/resumes.json';
+import resumesJson from '../data/resumes.json';
 import type { Locale } from '../data/content';
 import { withBase } from './paths';
 
@@ -6,6 +6,13 @@ type ResumeEntry = {
   file: string | null;
   fallback: Locale | null;
 };
+
+type ResumeConfig = {
+  default: Locale;
+  locales: Record<Locale, ResumeEntry>;
+};
+
+const resumes = resumesJson as ResumeConfig;
 
 export type ResolvedResume = {
   requestedLocale: Locale;
@@ -17,11 +24,12 @@ export type ResolvedResume = {
 
 export function resolveResume(locale: Locale): ResolvedResume {
   const visited = new Set<Locale>();
-  let current: Locale = locale;
+  let current: Locale | null = locale;
 
-  while (!visited.has(current)) {
+  while (current && !visited.has(current)) {
     visited.add(current);
-    const entry = resumes.locales[current] as ResumeEntry;
+    const entry: ResumeEntry | undefined = resumes.locales[current];
+    if (!entry) break;
 
     if (entry.file) {
       return {
@@ -33,13 +41,12 @@ export function resolveResume(locale: Locale): ResolvedResume {
       };
     }
 
-    if (!entry.fallback) break;
     current = entry.fallback;
   }
 
-  const fallbackLocale = resumes.default as Locale;
-  const fallback = resumes.locales[fallbackLocale] as ResumeEntry;
-  if (!fallback.file) {
+  const fallbackLocale = resumes.default;
+  const fallback = resumes.locales[fallbackLocale];
+  if (!fallback?.file) {
     throw new Error('No resume file is configured.');
   }
 

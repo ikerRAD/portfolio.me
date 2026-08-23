@@ -21,7 +21,11 @@ const portraitAlt = site.portrait.alt[locale as keyof typeof site.portrait.alt]
   ?? visual.alt;
 ---
 
-<div class:list={['profile-panel', portraitSrc && 'profile-panel--portrait']} role="img" aria-label={portraitSrc ? portraitAlt : visual.alt}>
+<div
+  class:list={['profile-panel', portraitSrc && 'profile-panel--portrait']}
+  role={portraitSrc ? undefined : 'img'}
+  aria-label={portraitSrc ? undefined : visual.alt}
+>
   {portraitSrc ? (
     <img class="profile-panel__portrait" src={portraitSrc} alt={portraitAlt} loading="eager" fetchpriority="high" />
   ) : (

@@ -24,7 +24,9 @@ const featured = content.experiences.filter((item) => item.featured);
 const otherRoles = content.experiences.filter((item) => !item.featured);
 const gymgoals = content.projects.find((item) => item.id === 'gymgoals')!;
 const otherProjects = content.projects.filter((item) => item.id !== 'gymgoals');
-const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString() : Astro.url.toString();
+const profileUrl = Astro.site
+  ? new URL(localizedPath(lang), Astro.site).toString()
+  : localizedPath(lang);
 ---
 
 <BaseLayout
@@ -32,7 +34,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
   route=""
   title={content.meta.defaultTitle}
   description={content.meta.defaultDescription}
-  jsonLd={personSchema(lang, canonical)}
+  jsonLd={personSchema(lang, profileUrl)}
 >
   <section class="hero">
     <div class="shell hero__inner">
@@ -57,7 +59,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
     </div>
 
     <div class="shell hero__stack">
-      <span>{content.home.contextLabel}</span>
+      <p class="eyebrow">{content.home.contextLabel}</p>
       <TagList items={content.skills.core} compact />
     </div>
   </section>

@@ -3,12 +3,27 @@
   "shortName": "Iker Pintado",
   "defaultLocale": "es",
   "locales": [
-    "es",
-    "en"
+    {
+      "code": "es",
+      "label": "Español",
+      "shortLabel": "ES",
+      "htmlLang": "es",
+      "dateLocale": "es-ES",
+      "ogLocale": "es_ES"
+    },
+    {
+      "code": "en",
+      "label": "English",
+      "shortLabel": "EN",
+      "htmlLang": "en",
+      "dateLocale": "en-GB",
+      "ogLocale": "en_GB"
+    }
   ],
   "linkedin": "https://www.linkedin.com/in/iker-pintado-garc%C3%ADa-008395201",
   "googlePlay": "https://play.google.com/store/apps/details?id=app.dev.gymgoals",
-  "profileUpdated": "2026-07-27",
+  "email": "contact@ikerpintado.com",
+  "profileUpdated": "2026-08-23",
   "showAcademicDetails": false,
   "location": {
     "es": "España",

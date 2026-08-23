@@ -129,7 +129,10 @@ for (const locale of localeCodes) {
   assertSameShape(baseContent, content, `contenido ${baseLocale}/${locale}`);
   assertSameIds(baseContent.experiences, content.experiences, 'experiences', baseLocale, locale);
   assertSameIds(baseContent.projects, content.projects, 'projects', baseLocale, locale);
-  assert(baseContent.aboutPage.languages.length === content.aboutPage.languages.length, `The list of spoken languages does not match between "${baseLocale}" and "${locale}".`);
+  assert(
+      baseContent.home.languages.length === content.home.languages.length,
+      `The list of spoken languages does not match between "${baseLocale}" and "${locale}".`
+  );
   assert(baseContent.skills.groups.length === content.skills.groups.length, `The technology groups do not match between "${baseLocale}" and "${locale}".`);
   assert(baseContent.courses.length === content.courses.length, `The list of courses does not match between "${baseLocale}" and "${locale}".`);
 }

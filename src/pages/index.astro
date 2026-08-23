@@ -1,19 +1,19 @@
 ---
-import { site } from '../data/content';
+import { getLocaleConfig, site } from '../data/content';
 import { localizedPath } from '../utils/paths';
 
 const destination = localizedPath(site.defaultLocale);
+const defaultLocale = getLocaleConfig(site.defaultLocale);
 ---
 
 <!doctype html>
-<html lang={site.defaultLocale}>
+<html lang={defaultLocale.htmlLang}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta http-equiv="refresh" content={`0;url=${destination}`} />
     <meta name="robots" content="noindex" />
     <title>{site.name}</title>
-    <link rel="canonical" href={destination} />
     <script define:vars={{ destination }} is:inline>
       window.location.replace(destination);
     </script>

@@ -1,6 +1,6 @@
 import type { Locale } from '../data/content';
 
-export type RouteId = '' | 'experience' | 'projects' | 'projects/gymgoals' | 'about' | 'cv';
+export type RouteId = '' | 'experience' | 'projects' | 'projects/gymgoals';
 
 export function withBase(path = ''): string {
   const rawBase = import.meta.env.BASE_URL || '/';

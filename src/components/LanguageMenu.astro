@@ -1,0 +1,41 @@
+---
+import { getLocaleConfig, localeOptions, type Locale } from '../data/content';
+import { localizedPath, type RouteId } from '../utils/paths';
+import Icon from './Icon.astro';
+
+interface Props {
+  lang: Locale;
+  route: RouteId;
+  label: string;
+  placement?: 'header' | 'mobile';
+}
+
+const { lang, route, label, placement = 'header' } = Astro.props;
+const currentLocale = getLocaleConfig(lang);
+---
+
+<details class:list={['language-menu', `language-menu--${placement}`]} data-language-menu>
+  <summary aria-label={`${label}: ${currentLocale.label}`} title={label}>
+    <Icon name="globe" size={16} />
+    <span>{currentLocale.shortLabel}</span>
+    <Icon name="chevron-down" size={14} class="language-menu__chevron" />
+  </summary>
+  <div class="language-menu__panel">
+    <p>{label}</p>
+    <div class="language-menu__options">
+      {localeOptions.map((locale) => (
+        <a
+          href={localizedPath(locale.code, route)}
+          lang={locale.htmlLang}
+          hreflang={locale.code}
+          class:list={[locale.code === lang && 'is-active']}
+          aria-current={locale.code === lang ? 'page' : undefined}
+        >
+          <span>{locale.label}</span>
+          <small>{locale.shortLabel}</small>
+          {locale.code === lang && <Icon name="check" size={15} />}
+        </a>
+      ))}
+    </div>
+  </div>
+</details>

@@ -12,8 +12,25 @@ const homeLocale = localeOptions.some(({ code }) => code === 'en') ? 'en' : site
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
-    <meta name="color-scheme" content="light" />
+    <meta name="robots" content="noindex" />
+    <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#f1f3ed" />
+    <script is:inline>
+      const storedTheme = localStorage.getItem('theme');
+      const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+      const theme =
+          storedTheme === 'light' || storedTheme === 'dark'
+              ? storedTheme
+              : (systemPrefersDark ? 'dark' : 'light');
+
+      document.documentElement.dataset.theme = theme;
+
+      const themeColor = theme === 'dark' ? '#0d1510' : '#f1f3ed';
+      document
+          .querySelector('meta[name="theme-color"]')
+          ?.setAttribute('content', themeColor);
+    </script>
     <title>Page not found — Iker Pintado García</title>
     <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
   </head>
@@ -48,6 +65,17 @@ const homeLocale = localeOptions.some(({ code }) => code === 'en') ? 'en' : site
               <rect x="188" y="48" width="14" height="10" />
               <rect x="202" y="40" width="24" height="18" />
               <rect x="226" y="48" width="16" height="10" />
+            </g>
+
+            <g class="error-scene__stars">
+              <rect x="34" y="22" width="4" height="4" />
+              <rect x="82" y="54" width="3" height="3" />
+              <rect x="118" y="26" width="4" height="4" />
+              <rect x="154" y="64" width="3" height="3" />
+              <rect x="246" y="24" width="4" height="4" />
+              <rect x="282" y="58" width="3" height="3" />
+              <rect x="328" y="34" width="4" height="4" />
+              <rect x="356" y="70" width="3" height="3" />
             </g>
 
             <!-- Minecraft-style ground + mound -->

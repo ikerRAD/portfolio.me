@@ -14,7 +14,7 @@ export default defineConfig({
   site: process.env.SITE_URL || derivedSite,
   base: configuredBase,
   output: 'static',
-  trailingSlash: 'always',
+  trailingSlash: 'ignore',
   compressHTML: true,
   build: {
     format: 'directory'

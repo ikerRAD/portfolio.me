@@ -1,6 +1,7 @@
 ---
 import { getContent, site, type Locale } from '../data/content';
 import { formatProfileDate } from '../utils/date';
+import { withBase } from '../utils/paths';
 import Icon from './Icon.astro';
 
 interface Props {
@@ -58,7 +59,7 @@ const emailHref = `mailto:${site.email}`;
 
     <div class="site-footer__bottom">
       <div class="site-footer__identity">
-        <span class="brand__line brand__line--footer" aria-hidden="true"></span>
+        <img src={withBase('/favicon.svg')} alt="" width="36" height="36" class="brand__logo" />
         <div>
           <strong>{site.name}</strong>
           <span>{content.home.role} · {content.home.specialty}</span>

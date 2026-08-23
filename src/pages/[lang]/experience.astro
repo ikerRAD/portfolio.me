@@ -6,6 +6,7 @@ import SectionHeading from '../../components/SectionHeading.astro';
 import SkillGroups from '../../components/SkillGroups.astro';
 import TagList from '../../components/TagList.astro';
 import { getContent, locales, site, type Locale } from '../../data/content';
+import { localizedPath } from '../../utils/paths';
 import { personSchema } from '../../utils/schema';
 
 export function getStaticPaths() {
@@ -14,7 +15,9 @@ export function getStaticPaths() {
 
 const { lang } = Astro.props as { lang: Locale };
 const content = getContent(lang);
-const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString() : Astro.url.toString();
+const profileUrl = Astro.site
+  ? new URL(localizedPath(lang), Astro.site).toString()
+  : localizedPath(lang);
 ---
 
 <BaseLayout
@@ -22,7 +25,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
   route="experience"
   title={content.meta.experienceTitle}
   description={content.meta.experienceDescription}
-  jsonLd={personSchema(lang, canonical)}
+  jsonLd={personSchema(lang, profileUrl)}
 >
   <PageHero
     kicker={content.experiencePage.kicker}
@@ -31,7 +34,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
   />
 
   <section class="timeline-section section-block" aria-label={content.experiencePage.timelineLabel}>
-    <div class="shell timeline">
+    <div class="shell">
       {content.experiences.map((experience, index) => (
         <ExperienceTimelineItem experience={experience} index={index} />
       ))}
@@ -53,7 +56,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
     </div>
   </section>
 
-  <section class="section-block education-section">
+  <section class="section-block">
     <div class="shell">
       <SectionHeading
         kicker={content.experiencePage.educationKicker}

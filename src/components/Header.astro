@@ -1,6 +1,6 @@
 ---
 import { getContent, site, type Locale } from '../data/content';
-import { localizedPath, type RouteId } from '../utils/paths';
+import { localizedPath, withBase, type RouteId } from '../utils/paths';
 import { resolveResume } from '../utils/resume';
 import Icon from './Icon.astro';
 import LanguageMenu from './LanguageMenu.astro';
@@ -25,7 +25,7 @@ const activeRoute = route.startsWith('projects') ? 'projects' : route;
 <header class="site-header">
   <div class="shell site-header__inner">
     <a class="brand" href={localizedPath(lang)} aria-label={`${site.name} — ${content.nav.home}`}>
-      <img src="/favicon.svg" alt="" class="brand__logo" />
+      <img src={withBase('/favicon.svg')} alt="" width="36" height="36" class="brand__logo" />
       <span class="brand__name">{site.name}</span>
     </a>
 
@@ -87,7 +87,6 @@ const activeRoute = route.startsWith('projects') ? 'projects' : route;
               {item.label}
             </a>
           ))}
-          <a href={localizedPath(lang, 'cv')}>{content.nav.cv}</a>
         </nav>
         <div class="mobile-menu__actions">
           <a href={resume.href} download><Icon name="download" size={17} />{content.common.downloadCv}</a>

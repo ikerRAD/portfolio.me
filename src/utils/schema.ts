@@ -3,18 +3,21 @@ import { getContent, site } from '../data/content';
 
 export function personSchema(locale: Locale, canonical?: string) {
   const content = getContent(locale);
+  const country = site.location[locale as keyof typeof site.location]
+    ?? site.location[site.defaultLocale as keyof typeof site.location];
+
   return {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: site.name,
     url: canonical,
     jobTitle: content.home.role,
-    address: {
+    address: country ? {
       '@type': 'PostalAddress',
-      addressCountry: site.location[locale]
-    },
+      addressCountry: country
+    } : undefined,
     sameAs: [site.linkedin],
-    knowsLanguage: content.aboutPage.languages.map((language) => language.name),
+    knowsLanguage: content.home.languages.map((language) => language.name),
     knowsAbout: content.skills.core
   };
 }

@@ -155,32 +155,8 @@ h1 {
   opacity: 0.22;
 }
 
-.error-scene__portal .portal-frame-dark {
-  fill: var(--error-accent-dark);
-}
-
-.error-scene__portal .portal-frame {
-  fill: var(--error-accent-strong);
-}
-
-.error-scene__portal .portal-core {
-  fill: #eff5ed;
-}
-
-.error-scene__portal .portal-code-text {
-  fill: var(--error-accent);
-  font-family: var(--error-font-mono);
-  font-size: 27px;
-  font-weight: 900;
-  letter-spacing: -2px;
-}
-
 .error-scene__terrain .grass {
   fill: #6f9e45;
-}
-
-.error-scene__terrain .grass-dark {
-  fill: #4f7728;
 }
 
 .error-scene__terrain .dirt {
@@ -214,16 +190,6 @@ h1 {
 
 .error-scene__trainer .jeans {
   fill: #3d5c78;
-}
-
-.error-scene__trainer .wood {
-  fill: var(--error-warm);
-}
-
-.error-scene__trainer .metal {
-  fill: #c8d0c8;
-  stroke: #68756d;
-  stroke-width: 2;
 }
 
 .missingno-light {
@@ -353,30 +319,6 @@ h1 {
   stroke-width: 2;
 }
 
-.error-scene__board .tile-light {
-  fill: #eff5ed;
-}
-
-.error-scene__board .tile-dark {
-  fill: #557f62;
-}
-
-.error-scene__board .board-outline {
-  fill: none;
-  stroke: var(--error-accent-strong);
-  stroke-width: 2;
-}
-
-.error-scene__chess .chess-dark {
-  fill: var(--error-text);
-}
-
-.error-scene__chess .chess-light {
-  fill: #fbfcf7;
-  stroke: var(--error-accent-strong);
-  stroke-width: 2;
-}
-
 @media (prefers-reduced-motion: no-preference) {
 
   .error-scene__capture-ball {
@@ -443,4 +385,55 @@ h1 {
   .error-card__visual::before {
     inset: 0.65rem;
   }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+:root[data-theme='dark'] body {
+  background: #0d1510;
+  color: #eef2ea;
+}
+
+:root[data-theme='dark'] .error-card {
+  background: #101913;
+  border-color: rgba(214, 228, 219, 0.12);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+}
+
+:root[data-theme='dark'] .error-code {
+  color: #89b596;
+}
+
+:root[data-theme='dark'] .error-message {
+  color: #b8c8bd;
+}
+
+:root[data-theme='dark'] .error-link {
+  background: #3d7450;
+  border-color: #3d7450;
+  color: #f5f7f1;
+}
+
+:root[data-theme='dark'] .error-link:hover {
+  background: #4a865d;
+  border-color: #4a865d;
+}
+
+:root[data-theme='dark'] .error-card__visual {
+  background: #162319;
+  border-color: rgba(214, 228, 219, 0.12);
+}
+
+.error-scene__stars rect {
+  fill: #dbe6de;
+}
+
+:root[data-theme='light'] .error-scene__stars rect {
+  opacity: 0.32;
+}
+
+:root[data-theme='dark'] .error-scene__stars rect {
+  opacity: 0.92;
 }
