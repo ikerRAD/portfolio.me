@@ -42,7 +42,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
         <ButtonLink href={site.googlePlay} label={content.common.googlePlay} icon="arrow-up-right" external />
       </div>
       <div class="case-hero__visual">
-        <PhoneMockup locale={lang} caption={content.gymgoalsPage.conceptualPreview} />
+        <PhoneMockup labels={content.gymgoalsPage.mockup} caption={content.gymgoalsPage.conceptualPreview} />
       </div>
     </div>
   </section>

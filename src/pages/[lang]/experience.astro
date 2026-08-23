@@ -28,13 +28,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
     kicker={content.experiencePage.kicker}
     title={content.experiencePage.title}
     intro={content.experiencePage.intro}
-  >
-    <div slot="aside" class="page-hero__index-card">
-      <span>{content.experiences.length}</span>
-      <p>{lang === 'es' ? 'contextos profesionales' : 'professional contexts'}</p>
-      <small>{lang === 'es' ? '2021 — actualidad' : '2021 — present'}</small>
-    </div>
-  </PageHero>
+  />
 
   <section class="timeline-section section-block" aria-label={content.experiencePage.timelineLabel}>
     <div class="shell timeline">
@@ -52,7 +46,7 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
         body={content.experiencePage.stackBody}
       />
       <div class="core-stack-panel">
-        <p>{lang === 'es' ? 'Asociaciones principales' : 'Core associations'}</p>
+        <p>{content.experiencePage.coreAssociationsLabel}</p>
         <TagList items={content.skills.core} />
       </div>
       <SkillGroups groups={content.skills.groups} />
@@ -76,13 +70,13 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString(
           </ul>
           {site.showAcademicDetails && (
             <details class="academic-details">
-              <summary>{lang === 'es' ? 'Detalles académicos' : 'Academic details'}</summary>
+              <summary>{content.experiencePage.academicDetailsLabel}</summary>
               <ul>{content.education.academicDetails.map((detail) => <li>{detail}</li>)}</ul>
             </details>
           )}
         </div>
         <div class="education-card__courses">
-          <p>{lang === 'es' ? 'Formación complementaria' : 'Additional learning'}</p>
+          <p>{content.experiencePage.additionalLearningLabel}</p>
           <ul>{content.courses.map((course) => <li>{course}</li>)}</ul>
         </div>
       </article>

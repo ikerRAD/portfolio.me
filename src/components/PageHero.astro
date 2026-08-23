@@ -5,16 +5,17 @@ interface Props {
   intro: string;
 }
 const { kicker, title, intro } = Astro.props;
-const hasAside = Astro.slots.has('aside');
 ---
 
 <section class="page-hero">
   <div class="shell page-hero__inner">
-    <div class="page-hero__copy">
+    <div>
       <p class="eyebrow">{kicker}</p>
       <h1>{title}</h1>
+    </div>
+
+    <div class="page-hero__aside">
       <p class="page-hero__intro">{intro}</p>
     </div>
-    {hasAside && <div class="page-hero__aside"><slot name="aside" /></div>}
   </div>
 </section>

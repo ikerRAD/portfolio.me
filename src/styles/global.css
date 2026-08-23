@@ -1678,52 +1678,28 @@ a {
 
 .page-hero__inner {
   display: grid;
-  grid-template-columns: minmax(0, 1.28fr) minmax(260px, 0.72fr);
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.7fr);
+  gap: clamp(2rem, 7vw, 6rem);
   align-items: end;
-  gap: clamp(3rem, 9vw, 8rem);
 }
 
 .page-hero h1 {
-  max-width: 15ch;
-  margin-bottom: 1.5rem;
-  font-size: clamp(3.5rem, 8vw, 7.2rem);
-  line-height: 0.9;
-}
-
-.page-hero__intro {
-  max-width: 48rem;
+  max-width: 18ch;
   margin-bottom: 0;
-  color: var(--muted);
-  font-size: clamp(1.05rem, 2vw, 1.28rem);
+  font-size: clamp(2.65rem, 5.6vw, 5.1rem);
+  line-height: 0.98;
 }
 
 .page-hero__aside {
   display: grid;
-  align-items: end;
-  min-width: 0;
+  align-content: end;
 }
 
-.page-hero__index-card {
-  border-left: 1px solid var(--border);
-  padding-left: clamp(1.5rem, 4vw, 3rem);
-}
-
-.page-hero__index-card span {
-  display: block;
-  color: var(--accent);
-  font-family: var(--font-display);
-  font-size: clamp(4rem, 9vw, 7rem);
-  line-height: 0.8;
-}
-
-.page-hero__index-card p {
-  margin: 1rem 0 0.25rem;
-  font-weight: 750;
-}
-
-.page-hero__index-card small {
-  color: var(--muted-2);
-  font-family: var(--font-mono);
+.page-hero__intro {
+  max-width: none;
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.96rem;
 }
 
 .page-hero__project-aside {
@@ -2871,13 +2847,6 @@ a {
   .project-card,
   .project-card--compact {
     min-height: 18rem;
-  }
-
-  .page-hero__index-card {
-    border-top: 1px solid var(--border);
-    border-left: 0;
-    padding-top: 2rem;
-    padding-left: 0;
   }
 
   .timeline-item {
