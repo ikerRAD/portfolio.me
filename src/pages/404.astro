@@ -1,21 +1,42 @@
 ---
-import { localeOptions, site } from '../data/content';
+import { getContent, localeOptions, site } from '../data/content';
 import { localizedPath, withBase } from '../utils/paths';
 import '../styles/404.css';
 
-const homeLocale = localeOptions.some(({ code }) => code === 'en') ? 'en' : site.defaultLocale;
+const supportedLocales = localeOptions.map(({ code }) => code);
+
+const translations = Object.fromEntries(
+    supportedLocales.map((locale) => [
+      locale,
+      getContent(locale)['404']
+    ])
+);
+
+const homePaths = Object.fromEntries(
+    supportedLocales.map((locale) => [
+      locale,
+      localizedPath(locale)
+    ])
+);
+
+const fallbackContent = getContent(site.defaultLocale)['404'];
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={site.defaultLocale}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
-    <meta name="robots" content="noindex" />
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#f1f3ed" />
-    <script is:inline>
+    <script
+        define:vars={{
+          supportedLocales,
+          defaultLocale: site.defaultLocale
+        }}
+        is:inline
+    >
       const storedTheme = localStorage.getItem('theme');
       const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
 
@@ -27,11 +48,41 @@ const homeLocale = localeOptions.some(({ code }) => code === 'en') ? 'en' : site
       document.documentElement.dataset.theme = theme;
 
       const themeColor = theme === 'dark' ? '#0d1510' : '#f1f3ed';
+
       document
           .querySelector('meta[name="theme-color"]')
           ?.setAttribute('content', themeColor);
+
+
+      // Language
+      const pathSegments = window.location.pathname
+          .split('/')
+          .filter(Boolean);
+
+      const pathLocale = pathSegments.find((segment) =>
+          supportedLocales.includes(segment)
+      );
+
+      const storedLocale = localStorage.getItem('language');
+
+      const browserLocale = navigator.language
+          ?.split('-')[0]
+          .toLowerCase();
+
+      const resolvedLocale =
+          (pathLocale && supportedLocales.includes(pathLocale))
+              ? pathLocale
+              : (storedLocale && supportedLocales.includes(storedLocale))
+                  ? storedLocale
+                  : (browserLocale && supportedLocales.includes(browserLocale))
+                      ? browserLocale
+                      : defaultLocale;
+
+      document.documentElement.lang = resolvedLocale;
+
+      window.__portfolio404Locale = resolvedLocale;
     </script>
-    <title>Page not found — Iker Pintado García</title>
+    <title>{fallbackContent.title}</title>
     <link rel="icon" href={withBase('/favicon.svg')} type="image/svg+xml" />
   </head>
 
@@ -39,13 +90,12 @@ const homeLocale = localeOptions.some(({ code }) => code === 'en') ? 'en' : site
     <main class="error-page">
       <section class="error-card">
         <div class="error-card__copy">
-          <p class="error-code">Error 404</p>
-          <h1>Page not found.</h1>
-          <p class="error-message">
-            The address may be incorrect, or the page may have moved. The rest of the portfolio is still available.
-          </p>
-          <a class="error-link" href={localizedPath(homeLocale)}>
-            <span>Back to the portfolio</span>
+          <p class="error-code" data-404-code>{fallbackContent.code}</p>
+          <h1 data-404-heading>{fallbackContent.heading}</h1>
+
+          <p class="error-message" data-404-message>{fallbackContent.message}</p>
+          <a class="error-link" href={localizedPath(site.defaultLocale)} data-404-back>
+            <span data-404-back-label>{fallbackContent.back}</span>
             <span aria-hidden="true">→</span>
           </a>
         </div>
@@ -158,5 +208,39 @@ const homeLocale = localeOptions.some(({ code }) => code === 'en') ? 'en' : site
         </div>
       </section>
     </main>
+    <script
+        define:vars={{
+          translations,
+          homePaths,
+          defaultLocale: site.defaultLocale
+        }}
+        is:inline
+    >
+      const activeLocale =
+          window.__portfolio404Locale &&
+          translations[window.__portfolio404Locale]
+              ? window.__portfolio404Locale
+              : defaultLocale;
+
+      const content = translations[activeLocale];
+
+      document.documentElement.lang = activeLocale;
+      document.title = content.title;
+
+      const code = document.querySelector('[data-404-code]');
+      const heading = document.querySelector('[data-404-heading]');
+      const message = document.querySelector('[data-404-message]');
+      const back = document.querySelector('[data-404-back]');
+      const backLabel = document.querySelector('[data-404-back-label]');
+
+      if (code) code.textContent = content.code;
+      if (heading) heading.textContent = content.heading;
+      if (message) message.textContent = content.message;
+      if (backLabel) backLabel.textContent = content.back;
+
+      if (back) {
+        back.setAttribute('href', homePaths[activeLocale]);
+      }
+    </script>
   </body>
 </html>

@@ -578,5 +578,12 @@
   ],
   "footer": {
     "title": "¿Te interesa cómo pienso y construyo?"
+  },
+  "404": {
+    "code": "Error 404",
+    "title": "Página no encontrada — Iker Pintado García",
+    "heading": "Página no encontrada.",
+    "message": "Puede que la dirección sea incorrecta o que la página se haya movido. El resto del portfolio sigue disponible.",
+    "back": "Volver al portfolio"
   }
 }

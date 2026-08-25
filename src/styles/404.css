@@ -55,6 +55,7 @@ body {
 }
 
 .error-card__copy {
+  min-width: 0;
   align-self: center;
   padding: clamp(2.2rem, 7vw, 5.5rem);
 }
@@ -73,7 +74,7 @@ h1 {
   max-width: 10ch;
   margin: 0;
   font-family: var(--error-font-display);
-  font-size: clamp(3.3rem, 8vw, 6.7rem);
+  font-size: clamp(3.3rem, 6vw, 5rem);
   font-weight: 500;
   letter-spacing: -0.055em;
   line-height: 0.9;

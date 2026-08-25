@@ -28,6 +28,7 @@ const currentLocale = getLocaleConfig(lang);
           href={localizedPath(locale.code, route)}
           lang={locale.htmlLang}
           hreflang={locale.code}
+          data-language={locale.code}
           class:list={[locale.code === lang && 'is-active']}
           aria-current={locale.code === lang ? 'page' : undefined}
         >
@@ -39,3 +40,15 @@ const currentLocale = getLocaleConfig(lang);
     </div>
   </div>
 </details>
+
+<script>
+  document.querySelectorAll<HTMLAnchorElement>('[data-language]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const locale = link.dataset.language;
+
+      if (locale) {
+        localStorage.setItem('language', locale);
+      }
+    });
+  });
+</script>
