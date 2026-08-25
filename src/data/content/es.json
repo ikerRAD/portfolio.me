@@ -1,7 +1,7 @@
 {
   "localeName": "Español",
   "meta": {
-    "defaultTitle": "Iker Pintado García — Senior Software Engineer",
+    "defaultTitle": "Iker Pintado García — Ingeniero de Software Senior",
     "defaultDescription": "Portfolio profesional de Iker Pintado García, ingeniero de software especializado en backend, sistemas distribuidos y plataformas de datos.",
     "experienceTitle": "Experiencia — Iker Pintado García",
     "experienceDescription": "Trayectoria profesional de Iker Pintado García en backend, sistemas distribuidos, procesamiento de datos, producto y plataformas de alta demanda.",
@@ -37,7 +37,7 @@
   },
   "home": {
     "eyebrow": "Ingeniero de Software · España",
-    "role": "Senior Software Engineer",
+    "role": "Ingeniero de Software Senior",
     "specialty": "Backend & Datos",
     "intro": [
       "Construyo productos y sistemas backend fiables con Python, Java y tecnologías distribuidas.",
@@ -264,7 +264,7 @@
     {
       "id": "vivelibre",
       "company": "ViveLibre",
-      "role": "Senior Software Engineer",
+      "role": "Ingeniero de Software Senior",
       "start": "2025-10",
       "end": null,
       "period": "Oct 2025 — actualidad",
@@ -307,7 +307,7 @@
     {
       "id": "bbva",
       "company": "BBVA Technology",
-      "role": "Software Engineer III",
+      "role": "Ingeniero de Software III",
       "start": "2024-04",
       "end": "2025-10",
       "period": "Abr 2024 — Oct 2025",
@@ -349,7 +349,7 @@
     {
       "id": "acciona",
       "company": "Acciona · Prime IT",
-      "role": "Software Engineer",
+      "role": "Ingeniero de Software",
       "start": "2023-09",
       "end": "2024-04",
       "period": "Sep 2023 — Abr 2024",
@@ -391,7 +391,7 @@
     {
       "id": "fever",
       "company": "Fever",
-      "role": "Software Engineer",
+      "role": "Ingeniero de Software",
       "start": "2023-01",
       "end": "2023-08",
       "period": "Ene 2023 — Ago 2023",
@@ -432,7 +432,7 @@
     {
       "id": "trantor",
       "company": "Trantor MKT",
-      "role": "Data Scientist & ML Engineer",
+      "role": "Científico de Datos & Ingeniero de ML",
       "start": "2021-12",
       "end": "2022-12",
       "period": "Dic 2021 — Dic 2022",

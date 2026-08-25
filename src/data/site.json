@@ -18,6 +18,14 @@
       "htmlLang": "en",
       "dateLocale": "en-GB",
       "ogLocale": "en_GB"
+    },
+    {
+      "code": "eu",
+      "label": "Euskara",
+      "shortLabel": "EU",
+      "htmlLang": "eu",
+      "dateLocale": "eu-ES",
+      "ogLocale": "eu_ES"
     }
   ],
   "linkedin": "https://www.linkedin.com/in/iker-pintado-garc%C3%ADa-008395201",
@@ -27,13 +35,15 @@
   "showAcademicDetails": false,
   "location": {
     "es": "España",
-    "en": "Spain"
+    "en": "Spain",
+    "eu": "Espainia"
   },
   "portrait": {
     "src": null,
     "alt": {
       "es": "Retrato de Iker Pintado García",
-      "en": "Portrait of Iker Pintado García"
+      "en": "Portrait of Iker Pintado García",
+      "eu": "Iker Pintado Garcíaren erretratua"
     }
   },
   "timeZone": "Europe/Madrid"

@@ -10,7 +10,8 @@
     "build": "node scripts/sync-profile-date.mjs && astro build",
     "preview": "astro preview",
     "profile:update": "node scripts/update-profile-date.mjs",
-    "validate": "node scripts/validate-content.mjs"
+    "validate": "node scripts/validate-content.mjs",
+    "locale:add": "node scripts/add-locale.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "3.7.3",

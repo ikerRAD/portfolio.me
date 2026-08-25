@@ -8,6 +8,10 @@
     "en": {
       "file": "/documents/cv-iker-pintado-en.pdf",
       "fallback": null
+    },
+    "eu": {
+      "file": null,
+      "fallback": "en"
     }
   }
 }

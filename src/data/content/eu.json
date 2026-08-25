@@ -1,0 +1,589 @@
+{
+  "localeName": "Euskara",
+  "meta": {
+    "defaultTitle": "Iker Pintado García — Senior Software Ingeniaria",
+    "defaultDescription": "Iker Pintado Garcíaren portfolio profesionala, backend-ean, sistema banatuetan eta datu-plataformetan espezializatutako software-ingeniaria.",
+    "experienceTitle": "Esperientzia — Iker Pintado García",
+    "experienceDescription": "Iker Pintado Garcíaren ibilbide profesionala backend-ean, sistema banatuetan, datu-prozesamenduan, produktuan eta eskari handiko plataformetan.",
+    "projectsTitle": "Proiektuak — Iker Pintado García",
+    "projectsDescription": "Iker Pintado Garcíaren aplikazio eta proiektu pertsonalak, Gymgoals, backend eta datu-proiektuak eta produktuko beste esperimentu batzuk barne.",
+    "gymgoalsTitle": "Gymgoals — Iker Pintado Garcíaren Android proiektua",
+    "gymgoalsDescription": "Gymgoals entrenamenduak sortu, kudeatu eta egiteko Android aplikazio bat da, Iker Pintado Garcíak proiektu pertsonal gisa garatua."
+  },
+  "nav": {
+    "home": "Hasiera",
+    "experience": "Esperientzia",
+    "projects": "Proiektuak"
+  },
+  "common": {
+    "skip": "Edukira joan",
+    "downloadCv": "CVa deskargatu",
+    "linkedin": "Hitz egin dezagun LinkedInen",
+    "email": "Idatzi posta elektronikoz",
+    "emailCopyLabel": "Helbide elektronikoa kopiatu",
+    "emailCopy": "Posta elektronikoa kopiatu",
+    "viewExperience": "Esperientzia guztia ikusi",
+    "viewProjects": "Proiektu guztiak ikusi",
+    "viewProject": "Proiektua ikusi",
+    "googlePlay": "Google Playn ikusi",
+    "backToProjects": "Proiektuetara itzuli",
+    "lastUpdated": "Profila eguneratuta",
+    "themeLight": "Gai argia erabili",
+    "themeDark": "Gai iluna erabili",
+    "menu": "Nabigazioa ireki",
+    "language": "Hizkuntza",
+    "primaryNavigation": "Nabigazio nagusia",
+    "mobileNavigation": "Mugikorreko nabigazioa"
+  },
+  "home": {
+    "eyebrow": "Software Ingeniaria · Espainia",
+    "role": "Senior Software Ingeniaria",
+    "specialty": "Backend & Datuak",
+    "intro": [
+      "Produktu eta backend sistema fidagarriak eraikitzen ditut Python, Java eta teknologia banatuekin.",
+      "Backend-ean eta datuetan espezializatuta egon arren, frontend-ean eta erabiltzaile-esperientzian ere parte hartzen dut proiektuak hala eskatzen duenean.",
+      "Ibilbide osoa hartzea gustatzen zait: behar bat ulertu, mantentzeko erraza den soluzio bat diseinatu, produkziora eraman eta produktuaren ikuspegiarekin etengabe hobetu."
+    ],
+    "leadership": "Nire lana inplementaziotik diseinu teknikora, koordinaziora eta zerbitzuen arduraraino hedatzen da.",
+    "availability": "Espainian kokatua · nazioarteko testuinguruetara irekita",
+    "currentKicker": "Azkena",
+    "currentTitle": "Produktua, datuak eta konektatutako gailuak",
+    "currentBody": "Telelaguntzako produktu propio baten abiaraztean parte hartzen dut hasierako fasetik pixkanakako hedapenera arte. Datuen analisi-taldearen barruan, konektatutako gailuek sortutako informazioa produktu erabilgarri bihurtzen duten zerbitzu, datu-fluxu eta barne-tresnekin lan egiten dut.",
+    "currentPoints": [
+      {
+        "title": "End-to-end erantzukizuna",
+        "text": "Diseinua, garapena, probak, hedapena, mantentzea eta eboluzioa."
+      },
+      {
+        "title": "Kalitate inkrementala",
+        "text": "Testing oinarri pragmatikoa, produktua geldiarazi gabe aurrera egiteko."
+      },
+      {
+        "title": "Produktuaren testuingurua",
+        "text": "Erabiltzaileekin eta stakeholderekin lotutako erabaki teknikoak."
+      },
+      {
+        "title": "Erronka teknikoak ebaztea",
+        "text": "Erabaki teknikoak hartu eta arazo irekiak soluzio sendo bihurtzea, produktu bat hutsetik eraikitzen den bitartean."
+      }
+    ],
+    "selectedKicker": "Esperientzia",
+    "selectedTitle": "Backend-a, datuak eta produktua testuinguruan",
+    "selectedBody": "Bankan, trafiko handiko plataformetan, konektatutako produktuetan, IA aplikatuan eta datu-inguruneetan lan egin dut. Etapa bakoitzak pieza desberdin bat ematen du; guztiek batera gaur egun lan egiteko dudan modua osatzen dute.",
+    "allRolesTitle": "Ibilbide bat, testuinguru desberdinak",
+    "projectsKicker": "Proiektu pertsonalak",
+    "projectsTitle": "Jakin-minagatik ere eraikitzea",
+    "projectsBody": "Lan nagusitik kanpo hainbat proiektu mantentzen ditut teknologia desberdinak ikasteko eta praktikatzeko, ideiak probatzeko eta produktu gehiago eraikitzen jarraitzeko, esperimentu bakoitza proiektu handi bihurtu beharrik gabe.",
+    "principlesKicker": "Nola lan egiten dudan",
+    "principlesTitle": "Autonomia, burbuila batean sartu gabe",
+    "principlesBody": "Gustatzen zait independentziaz aurrera egitea, erabakiak hartzea eta emaitzaren ardura hartzea, baina taldea, produktua eta eraikitzen dudana erabiliko edo mantenduko duten pertsonak bistatik galdu gabe.",
+    "principles": [
+      {
+        "title": "Autonomoa",
+        "text": "Ikertu, proposatu eta lanak produkziora arte eramaten ditut, baina badakit noiz kontrastatu erabaki bat aurrera jarraitu aurretik."
+      },
+      {
+        "title": "Pragmatikoa",
+        "text": "Arazoarekiko proportzionalak diren soluzio argi eta mantengarriak bilatzen ditut, benetako baliorik ematen ez duen konplexutasuna saihestuz."
+      },
+      {
+        "title": "Zehatza",
+        "text": "Sistema batek denboran ondo eusteko behar dituen xehetasunak zaintzen ditut: probak, behagarritasuna, mantengarritasuna eta erabiltzaile-esperientzia ona."
+      }
+    ],
+    "contextLabel": "Teknologia nagusiak",
+    "visual": {
+      "eyebrow": "Ideia batetik produkziora",
+      "lines": [
+        "Backend",
+        "Datuak",
+        "Produktua"
+      ],
+      "caption": "Eraiki · hedatu · eboluzionatu",
+      "alt": "Backend-ari, datuei eta produktuari buruzko konposizio editorial asimetrikoa"
+    },
+    "languagesKicker": "Hizkuntzak",
+    "languagesTitle": "Testuinguru partekatua, hizkuntza batean baino gehiagotan",
+    "languages": [
+      {
+        "name": "Gaztelania",
+        "level": "jatorrizko hizkuntza"
+      },
+      {
+        "name": "Ingelesa",
+        "level": "C1"
+      },
+      {
+        "name": "Euskara",
+        "level": "B2"
+      }
+    ]
+  },
+  "experiencePage": {
+    "kicker": "Esperientzia profesionala",
+    "title": "Sistema desberdinak, lan egiteko modu bera",
+    "intro": "Nire esperientziak backend-a, datuak eta sistema banatuak uztartzen ditu konstante batekin: produkzioan erabiltzen, operatzen eta eboluzionatzen diren soluzioak eraikitzea.",
+    "timelineLabel": "Ibilbide profesionala",
+    "stackKicker": "Teknologia testuinguruan",
+    "stackTitle": "Tresnak, ez ranking bat",
+    "stackBody": "Ez dut ezagutza-maila ehunekotan adierazten. Hemen nire esperientzian pisu handiena izan duten teknologiak biltzen ditut, erabili dudan guztiaren zerrenda osoa egin nahi izan gabe.",
+    "educationKicker": "Prestakuntza",
+    "educationTitle": "Oinarri akademikoa; abiapuntua",
+    "educationBody": "Gaur egun esperientzia profesionala da nire profilaren ardatza, baina prestakuntzak nire ibilbidearen zati garrantzitsua izaten jarraitzen du eta bidean sortu zaizkidan interesetako batzuk ere islatzen ditu.",
+    "coreAssociationsLabel": "Teknologia nagusiak",
+    "academicDetailsLabel": "Xehetasun akademikoak",
+    "additionalLearningLabel": "Prestakuntza osagarri nabarmendua"
+  },
+  "projectsPage": {
+    "kicker": "Proiektu pertsonalak",
+    "title": "Benetan eraikitzera bultzatzen nauten ideia txikiak",
+    "intro": "Nire proiektu pertsonalak askatasunez ikasteko, teknologiak eta ideiak probatzeko eta gero ikasitakoa lan profesionalera eramateko espazio bat dira. Produktuari, garapenari eta argitalpenari buruzko erabakiak nire kabuz hartzeko aukera ere ematen didate.",
+    "featuredKicker": "Proiektu nabarmendua",
+    "featuredTitle": "Google Playra iritsi zen proiektu txiki bat",
+    "featuredBody": "Entrenamenduak sortu, kudeatu eta egiteko local-first Android aplikazio bat, boladen jarraipenarekin. Erasmus garaian sortu zen eta Google Playn argitaratutako proiektu pertsonal gisa hazten jarraitu zuen.",
+    "experimentsKicker": "Beste proiektu esanguratsu batzuk",
+    "experimentsTitle": "Proiektu teknikoak eta esperimentuak",
+    "experimentsBody": "Hemen backend eta datu-proiektu osoak, hasierako faseko ideiak eta artxibatutako proiektuak elkartzen dira. Ez dute guztiek irismen bera, baina bakoitzak ikasteko, diseinatzeko eta eraikitzeko modu desberdin bat adierazten du."
+  },
+  "gymgoalsPage": {
+    "kicker": "Proiektu pertsonala · Android",
+    "title": "Gymgoals",
+    "lead": "Entrenamenduak sortu, kudeatu eta egin aplikazio sinple batekin, zerbait garrantzitsua ere gogorarazten duena: konstantzia.",
+    "status": "Google Playn eskuragarri",
+    "originKicker": "Jatorria",
+    "originTitle": "Unibertsitateko proiektutik mantendutako hobby batera",
+    "originBody": [
+      "Gymgoals Erasmus garaian sortu zen, unibertsitateko lan batetik abiatutako proiektu gisa. Ideia eta erabilitako teknologiak gustatu zitzaizkidanez, mantentzea, argitaratzea eta nire kabuz hobetzen jarraitzea erabaki nuen.",
+      "Ez dut teknikoki iraultzailea den aplikazio gisa aurkezten. Bere balioa ziklo osoa egin izanean dago: erabilera bat pentsatu, eraiki, argitaratu eta mantendu, atzean inolako betebehar profesionalik izan gabe.",
+      "Gaur egun, tartea aurkitzen dudanean, hobekuntzak eta eguneraketak gehitzen jarraitzen dut, eskuratzen ditudan ezagutza berriak aplikatuz. Aplikazioaren backlog-ak 50 hobekuntza-ideia baino gehiago ditu. Batzuk dagoeneko prest daude etorkizuneko eguneraketetan sartzeko, eta beste batzuk garatzeko zain daude oraindik."
+    ],
+    "featuresKicker": "Zer egiteko aukera ematen du",
+    "featuresTitle": "Entrenatzeko oinarri argi bat",
+    "features": [
+      "Asteko entrenamenduak eta haien ariketak sortu eta antolatu.",
+      "Entrenamendu bakoitzean sartutako ariketak kudeatu.",
+      "Entrenamenduak aplikaziotik bertatik egin, esleitutako egunean.",
+      "Entrenamendu-boladaren jarraipena egin."
+    ],
+    "technicalKicker": "Egungo erabakiak",
+    "technicalTitle": "Sinplea, lokala eta nahita txikia",
+    "technicalBody": "Egungo bertsioa Javan garatuta dago, XML bistak erabiltzen ditu eta datuak lokalean gordetzen ditu. Proiektua hazten eta mantentzen den heinean teknologia eta eredu modernoagoetara migratzea da asmoa, ikaskuntza-prozesua eta ideia berriekin esperimentatzeko gaitasuna arriskuan jarri gabe.",
+    "learningKicker": "Zer adierazten duen",
+    "learningTitle": "Eginez ikastea, konplexutasuna apaindu gabe",
+    "learningBody": "Gymgoals Android-ekin, produktuarekin eta UXarekin esperimentatzen jarraitzeko, nire kabuz ideiak probatzeko eta proiektu profesional baten beharretatik kanpo ikasteko nire espazioa ere bada.",
+    "privacyNote": "Aplikazioak ez du daturik biltzen edo partekatzen. Datu guztiak lokalean gordetzen ditu eta ez du erregistrorik edo Interneteko konexiorik behar funtzionatzeko; horri esker, erabiltzaileak modu erabat pribatuan erabil dezake.",
+    "conceptualPreview": "Interfazearen irudikapen kontzeptuala; ez dira benetako pantaila-argazkiak."
+  },
+  "skills": {
+    "core": [
+      "Python",
+      "Java",
+      "SQL",
+      "NoSQL",
+      "FastAPI / Django",
+      "Dash",
+      "NumPy / Pandas",
+      "Apache Spark",
+      "Kafka",
+      "Kubernetes",
+      "Redis",
+      "Sistema banatuak",
+      "Datu-plataformak",
+      "CI/CD",
+      "Angular",
+      "Android",
+      "WebSockets",
+      "MQTT",
+      "REST APIak",
+      "GraphQL",
+      "Grafana",
+      "AWS"
+    ],
+    "groups": [
+      {
+        "title": "Backend",
+        "items": [
+          "Python",
+          "Java",
+          "FastAPI",
+          "Django",
+          "Flask",
+          "REST",
+          "GraphQL",
+          "Strawberry",
+          "WebSockets",
+          "gRPC"
+        ]
+      },
+      {
+        "title": "Datuak eta gertaerak",
+        "items": [
+          "SQL",
+          "Apache Spark",
+          "Kafka",
+          "Kafka Streams",
+          "ClickHouse",
+          "MongoDB",
+          "PostgreSQL",
+          "Redis",
+          "Apache Airflow",
+          "NumPy / Pandas",
+          "MQTT"
+        ]
+      },
+      {
+        "title": "Plataforma",
+        "items": [
+          "Kubernetes",
+          "Docker",
+          "ArgoCD",
+          "Jenkins",
+          "CI/CD",
+          "Grafana",
+          "AWS",
+          "Azure",
+          "Helm",
+          "Portainer"
+        ]
+      },
+      {
+        "title": "Produktua eta interfazeak",
+        "items": [
+          "Dash",
+          "Angular",
+          "JavaScript",
+          "Android",
+          "Astro",
+          "React",
+          "Jetpack Compose"
+        ]
+      }
+    ]
+  },
+  "experiences": [
+    {
+      "id": "vivelibre",
+      "company": "ViveLibre",
+      "role": "Senior Software Ingeniaria",
+      "start": "2025-10",
+      "end": null,
+      "period": "Urr 2025 — gaur egun",
+      "featured": true,
+      "homeSummary": "Telelaguntzako produktu propioa, datu-fluxuak eta konektatutako gailuetarako barne-tresnak.",
+      "summary": "Datuen analisi-taldeko kidea naiz telelaguntzako produktu propio baten pixkanakako abiaraztean. Konektatutako gailuek sortutako informazioarekin lotutako zerbitzu, fluxu eta barne-tresnekin lan egiten dut.",
+      "highlights": [
+        "End-to-end erantzukizunarekin lan egiten dut parte hartzen dudan zerbitzuetan: diseinua, garapena, probak, hedapena, mantentzea, gorabeherak eta eboluzioa.",
+        "Taldearekin batera, konektatutako gailuekin denbora errealeko zerbitzuen eta beste sistema batzuekiko integrazioen bidez elkarreragiteko barne-tresnak garatu nituen.",
+        "Grafana erabiltzea proposatu nuen eta ClickHouse gaineko dashboard-ak eraiki nituen, ahalmen txikiagoko bistaratzeak ordezkatu eta zentralizatzeko eta datuen analisi operatiboa errazteko.",
+        "Gure barne-tresna erabilienaren interfazea erabat birdiseinatu nuen, mantengarritasunean, osagai berrerabilgarrietan eta erabiltzaile-esperientzian arreta jarriz.",
+        "pytest erabiliz testing-aren hasierako oinarria ezarri nuen hainbat zerbitzutan, kode berri edo aldatutakoaren gaineko estrategia inkrementala aplikatuz.",
+        "Erabaki teknikoetan, lehentasunen ezarpenean, kode-berrikuspenetan, entregen koordinazioan eta stakeholderekin zuzeneko elkarrizketetan parte hartzen dut."
+      ],
+      "metrics": [
+        {
+          "value": "~%90",
+          "label": "estaldura biltegi kritikoetan, probarik gabeko kode-oinarri batetik abiatuta"
+        },
+        {
+          "value": "~%70",
+          "label": "barne-fluxuetako eskuzko zereginen kopuruaren murrizketa estimatua, automatizazio eta tresna berrien bidez"
+        }
+      ],
+      "technologies": [
+        "Python",
+        "Java",
+        "FastAPI",
+        "Dash",
+        "Kafka",
+        "Redis",
+        "MongoDB",
+        "MySQL",
+        "ClickHouse",
+        "Grafana",
+        "WebSockets",
+        "Kubernetes"
+      ]
+    },
+    {
+      "id": "bbva",
+      "company": "BBVA Technology",
+      "role": "Software Ingeniaria III",
+      "start": "2024-04",
+      "end": "2025-10",
+      "period": "Api 2024 — Urr 2025",
+      "featured": true,
+      "homeSummary": "LRBAren garapena eta eboluzioa, Java eta Spark-en oinarritutako batch framework propioa, azpiegituraren eta exekuzio-inguruneen gaineko erantzukizunarekin ere.",
+      "summary": "LRBAren garapenean eta eboluzioan lagundu nuen, Java eta Apache Spark-en oinarritutako batch framework eta ekosistema propioa, irakurketa, transformazio eta idazketa prozesu konfiguragarriak banku-ingurune batean exekutatzeko.",
+      "highlights": [
+        "Urruneko objektu-biltegietatik fitxategi bitarrak irakurri eta idazteko konektore generikoak diseinatu eta garatu nituen, formatuaren mende egon gabe.",
+        "API konektoreetarako OAuth 2.0 autentikazio-geruza konfiguragarri eta hedagarria diseinatu nuen, hasieran client credentials eta bearer tokenetarako euskarriarekin.",
+        "Framework-aren eta haren ekosistemaren hainbat arlotan lan egin nuen, kudeatutako prozesuen kopurua urtean gutxi gorabehera %20 hazten zen plataforma baten barruan.",
+        "Taldeko erreferentziazko pertsonetako bat bihurtu nintzen bankuko beste zerbitzuek job-ak eta exekuzioak kudeatzeko erabiltzen zuten Flask APIrako, baita Python-eko beste garapen batzuetarako ere.",
+        "Guardiatan eta produkzio-euskarrian parte hartu nuen: diagnostikoa, konfigurazio-doikuntzak, Kubernetes-en premiazko esku-hartzeak ArgoCD bidez eta taldeen arteko koordinazioa."
+      ],
+      "metrics": [
+        {
+          "value": "~%20",
+          "label": "kudeatutako prozesuen kopuruaren urteko hazkundea"
+        },
+        {
+          "value": "~%50",
+          "label": "hedapenetan eta inguruneen kudeaketan eskuzko esku-hartzearen murrizketa, automatizazioaren bidez"
+        }
+      ],
+      "technologies": [
+        "Java",
+        "Apache Spark",
+        "Go",
+        "Flask",
+        "Django",
+        "MongoDB",
+        "Kubernetes",
+        "Helm",
+        "ArgoCD",
+        "Jenkins",
+        "REST",
+        "CI/CD"
+      ]
+    },
+    {
+      "id": "acciona",
+      "company": "Acciona · Prime IT",
+      "role": "Software Ingeniaria",
+      "start": "2023-09",
+      "end": "2024-04",
+      "period": "Ira 2023 — Api 2024",
+      "featured": false,
+      "homeSummary": "Ikusmen artifizialarekin, edge computing-arekin, IA aplikatuarekin eta ETL prozesuekin lotutako proiektuen garapena eta eboluzioa.",
+      "summary": "Ikusmen artifizialarekin, edge computing-arekin, IA aplikatuarekin eta ETL prozesuekin lotutako proiektuen garapena eta eboluzioa.",
+      "highlights": [
+        "Errepideak segmentazio semantikoaren, pitzaduren detekzio eta sailkapenaren eta OpenCV bidezko prozesamenduaren bidez aztertzeko edge gailu baten software osoaren ardura hartu nuen.",
+        "TensorFlow eta PyTorch-ekin garatutako modeloak ikertu, parametrizatu eta integratu nituen Raspberry Pi eta NVIDIA Jetson Nanorako.",
+        "GPT-4n oinarritutako chatbot bat zuen onboarding web irisgarri baten sorreran parte hartu nuen, galdera posibleen multzo kontrolatu batera mugatuta.",
+        "Python-en ETL prozesuak garatu nituen scraping, Excel, API eta datu-baseetatik datuak ateratzeko, eraldatzeko eta PostgreSQLen gordetzeko. Era berean, datu horiek Grafana dashboard-ak hornitzen zituzten eta REST APIen bidez eskaintzen ziren.",
+        "Django-n sistema baten arkitektura eta datu-eredua diseinatu eta garatu nituen dokumentu-erregistroak blockchain desberdinetan orkestratzeko, job konfiguragarriekin, transakzioen aldizkako exekuzioarekin, dokumentuen trazabilitatea bermatzeko Merkle zuhaitzen bidezko taldekatzerekin eta egoeraren monitorizazio asinkronoarekin."
+      ],
+      "metrics": [
+        {
+          "value": "~4.25 FPS",
+          "label": "Jetson Nano batean prozesatzea, errepideak segmentatu eta pitzadurak denbora errealean sailkatuz"
+        },
+        {
+          "value": "10K+",
+          "label": "blockchain transakzio programatu eta monitorizatu, dokumentu-plataformaren hedapenaren lehen hiruhilekoan"
+        }
+      ],
+      "technologies": [
+        "Python",
+        "Java",
+        "TensorFlow",
+        "PyTorch",
+        "YOLO",
+        "OpenCV",
+        "PostgreSQL",
+        "Raspberry Pi",
+        "Jetson Nano",
+        "Angular",
+        "Django",
+        "Blockchain"
+      ]
+    },
+    {
+      "id": "fever",
+      "company": "Fever",
+      "role": "Software Ingeniaria",
+      "start": "2023-01",
+      "end": "2023-08",
+      "period": "Urt 2023 — Abu 2023",
+      "featured": false,
+      "homeSummary": "Trafiko handiko plataforma baten backend-a. Feature berrien garapena, produktuaren eboluzioa eta end-to-end mantentzea.",
+      "summary": "Monolito nagusi batean eta inguruko hainbat mikrozerbitzutan oinarritutako trafiko handiko plataforma baten backend garapena, Angular frontend-ean noizbehinkako ekarpenekin.",
+      "highlights": [
+        "Erabiltzaileen telefonoak kudeatzeko sistema diseinatu eta inplementatu nuen: alta, ezabaketa, herrialde-kodeak, bakartasuna eta SMS bidezko OTP egiaztapena.",
+        "Barne-zerbitzu desberdinetarako erabiltzaile eta baimenen kudeaketa-sistema garatu nuen Django Admin erabiliz.",
+        "Sitemap-a sortzeko prozesua birdiseinatu nuen query kopurua murrizteko, berrerabil daitezkeen datuak cacheatzeko eta hizkuntza-aldaera guztiak behar bezala estaltzeko; exekuzio-denbora ~60 s-tik ~10 s-ra jaitsi zen.",
+        "Aplikazioaren nazioartekotze-geruza zabaldu nuen hizkuntza berriak gehitzeko eta edukietan, ibilbideetan eta lotutako funtzionalitateetan modu koherentean hedatzen zirela bermatzeko.",
+        "Osagai asinkrono eta gertaeretan oinarritutakoekin lan egin nuen, egunean mota desberdinetako milioi bat eragiketa baino gehiago kudeatzen zituen plataforma batean."
+      ],
+      "metrics": [
+        {
+          "value": "1M+",
+          "label": "eguneroko eragiketa plataforma korporatibo osoan"
+        },
+        {
+          "value": "50K+",
+          "label": "nik garatutako sistemak kudeatutako erabiltzaileen telefono egiaztatuak, hedapenaren lehen astean"
+        }
+      ],
+      "technologies": [
+        "Python",
+        "Django",
+        "Flask",
+        "Angular",
+        "Kafka",
+        "RabbitMQ",
+        "Celery",
+        "Redis",
+        "PostgreSQL",
+        "Kubernetes",
+        "ArgoCD"
+      ]
+    },
+    {
+      "id": "trantor",
+      "company": "Trantor MKT",
+      "role": "Datuen Zientzialaria & MLko Ingeniaria",
+      "start": "2021-12",
+      "end": "2022-12",
+      "period": "Abe 2021 — Abe 2022",
+      "featured": false,
+      "homeSummary": "Marketinera bideratutako IA produktu baten lehen bertsioa, nortasunean, interes inplizituetan eta irudien hautaketa semantikoan oinarritua.",
+      "summary": "Startup baten IA produktuaren lehen bertsioan parte hartu nuen, marketinera bideratua eta nortasunean, interes inplizituetan eta irudien hautaketa semantikoan oinarritua.",
+      "highlights": [
+        "Big Five ereduaren emaitzak eta gustu pertsonalei buruzko testu irekiko galderak uztartzen zituzten inkestetako datuak prestatu eta baliozkotu nituen.",
+        "Prozesatutako eta erredundanteak ziren aldagaiak garbitu nituen garapenean eta baliozkotzean erabilitako dataset-aren kalitatea hobetzeko.",
+        "Kanpainetarako interes erabilgarriak inferitzeko diseinatutako deep learning modelo batean lagundu nuen, bereziki Facebook ekosisteman.",
+        "Hitz eta kontzeptu abstraktuetatik irudiak hautatzen zituen aplikazio bat garatu nuen, WordNet bezalako baliabide semantikoak erabiliz.",
+        "A/B testing-ean parte hartu nuen modelo desberdinak elkarren artean eta marketin-praktika tradizionalen aurka alderatuz, konbertsio eta engagement metrikak produktuaren eboluziorako erreferentzia gisa erabilita."
+      ],
+      "metrics": [
+        {
+          "value": "~%7",
+          "label": "CR (Conversion Rate) igoera A/B kanpainetan, errendimendu oneneko IA modeloekin praktika tradizionalen aldean, eskala txikiko esperimentuetan"
+        }
+      ],
+      "technologies": [
+        "Python",
+        "TensorFlow",
+        "Scikit-learn",
+        "Pandas",
+        "NumPy",
+        "WordNet"
+      ]
+    }
+  ],
+  "gymgoals": {
+    "home": "Hasiera",
+    "training": "Entrenamendua",
+    "streak": "Bolada",
+    "record": "Errekorra",
+    "done": "Eginda"
+  },
+  "projects": [
+    {
+      "id": "gymgoals",
+      "name": "Gymgoals",
+      "type": "Android aplikazioa",
+      "status": "Argitaratua",
+      "featured": true,
+      "summary": "Entrenamenduak sortu, kudeatu eta egin, konstantzia boladen bidez erregistratzen duzun bitartean.",
+      "detail": "Java eta XML bistekin garatutako local-first proiektua. Erasmus programako egonaldian sortu zen eta hobby gisa jarraitu zuen Google Playn argitaratu arte. Gaur egun, tartea aurkitzen dudanean, aplikazioan lanean jarraitzen dut mantendu eta eguneratzeko, eskuratzen ditudan ezagutza berriak aplikatuz.",
+      "technologies": [
+        "Java",
+        "Android Views",
+        "XML",
+        "Room",
+        "Firebase"
+      ]
+    },
+    {
+      "id": "admotion",
+      "name": "AdMotion",
+      "type": "Mugikorreko aplikazioa",
+      "status": "Diseinu eta garapenaren hasierako fasean",
+      "featured": false,
+      "summary": "Zure mugikorreko aplikazioetako AdMob-i lotutako insight-ak modu erosoago eta pertsonalizatuagoan kontsultatu.",
+      "detail": "Jetpack Compose-rekin egindako esplorazio bat, AdMob-i lotutako insight-ak modu erosoago eta pertsonalizatuagoan kontsultatzeko. Oraindik ez dago publikoki eskuragarri.",
+      "technologies": [
+        "Android",
+        "Jetpack Compose",
+        "OAuth 2.0",
+        "Firebase",
+        "Room"
+      ]
+    },
+    {
+      "id": "argus-crypto",
+      "name": "ArgusCrypto",
+      "type": "Backend eta datu-plataforma",
+      "status": "Artxibatua",
+      "featured": false,
+      "summary": "Kriptomoneten prezioen ingestioa, biltegiratzea eta bistaratzea hainbat exchange-tatik, kontsulta historikoekin eta denbora errealeko eguneraketekin.",
+      "detail": "Binance eta Kraken integratzen ditu Celery eta RabbitMQ bidezko aldizkako zereginekin, REST API bat eta WebSocket bat eskaintzen ditu FastAPIrekin eta datuak Streamlit dashboard batean aurkezten ditu. Backend-ak PostgreSQL, SQLAlchemy eta Alembic erabiltzen ditu, domeinu, aplikazio eta azpiegitura geruzetan antolatuta dago eta proba-suite zabala dauka.",
+      "technologies": [
+        "FastAPI",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "Celery",
+        "RabbitMQ",
+        "WebSockets",
+        "Streamlit",
+        "Plotly",
+        "Docker"
+      ]
+    },
+    {
+      "id": "meteo-analyzer",
+      "name": "MeteoAnalyzer",
+      "type": "APIa eta datu-prozesamendua",
+      "status": "Artxibatua",
+      "featured": false,
+      "summary": "Hiriaren araberako datu meteorologiko historikoak kargatzen ditu eta tenperatura eta prezipitazio estatistikak REST API baten bidez eskaintzen ditu.",
+      "detail": "Open-Meteo kontsultatzeko, hirien bilaketa anbiguoak ebazteko eta datuak PostgreSQLen gordetzeko management command konfiguragarri bat dauka. Aplikazioak estatistikak Pandasekin kalkulatzen ditu, APIa OpenAPIrekin dokumentatzen du, Docker Compose bidez exekutatzen da eta bere geruza nagusietan probak dauzka.",
+      "technologies": [
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "PostgreSQL",
+        "Pandas",
+        "OpenAPI",
+        "Docker"
+      ]
+    },
+    {
+      "id": "ingiftory",
+      "name": "Ingiftory",
+      "type": "Web aplikazioa",
+      "status": "Artxibatua",
+      "featured": false,
+      "summary": "Nahi diren oparien inbentarioa, erosketa-estekekin, dagoeneko erositako artikuluen markaketarekin eta hartzaileari aukeratutako opariak ezkutatzeko sistemarekin.",
+      "detail": "Django Admin eta PostgreSQL erabiltzen dituen proiektua, nire inguruko pertsonen artean opariak kudeatzeko barne-erabilerarako. Ez dago publikoki eskuragarri; VPN bidez sartzen den zerbitzari pribatu batean dago hedatuta.",
+      "technologies": [
+        "Python",
+        "Django",
+        "Django Admin",
+        "PostgreSQL",
+        "Portainer"
+      ]
+    }
+  ],
+  "education": {
+    "institution": "Euskal Herriko Unibertsitatea · UPV/EHU",
+    "degree": "Informatika Ingeniaritzako Gradua · Konputazioko aipamena",
+    "period": "2019 — 2023",
+    "highlights": [
+      "Nazioarteko aipamena, graduaren zati bat ingelesez egiteagatik.",
+      "2022/23 ikasturtea Robert Gordon Universityn (Eskozia), Erasmus programaren bidez.",
+      "Bikaintasun akademikoaren unibertsitate-aitorpena.",
+      "ICPC SWERC 2022rako sailkapena."
+    ],
+    "academicDetails": [
+      "Batez besteko nota: 8,86/10.",
+      "Ohorezko matrikula zortzi irakasgaitan."
+    ]
+  },
+  "courses": [
+    "Argo CD Essential Guide for End Users with Practice — Udemy",
+    "gRPC [Java] Master Class: Build Modern API & Microservices — Udemy"
+  ],
+  "footer": {
+    "title": "Interesatzen zaizu nola pentsatzen eta eraikitzen dudan?"
+  },
+  "404": {
+    "code": "Error 404",
+    "title": "Orria ez da aurkitu — Iker Pintado García",
+    "heading": "Orria ez da aurkitu.",
+    "message": "Baliteke helbidea okerra izatea edo orria lekuz aldatu izana. Portfolioaren gainerakoa eskuragarri dago oraindik.",
+    "back": "Portfoliora itzuli"
+  }
+}
