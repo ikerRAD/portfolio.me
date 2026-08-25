@@ -1,9 +1,13 @@
 ---
+import { getContent, type Locale } from '../data/content';
+
 interface Props {
+  lang: Locale;
   caption?: string;
 }
 
-const { caption } = Astro.props;
+const { lang, caption } = Astro.props;
+const content = getContent(lang);
 ---
 
 <figure class="phone-figure">
@@ -27,19 +31,19 @@ const { caption } = Astro.props;
       </div>
 
       <div class="phone-ui__tabs" aria-hidden="true">
-        <span class="is-active">Home</span>
-        <span>Training</span>
+        <span class="is-active">{content.gymgoals.home}</span>
+        <span>{content.gymgoals.training}</span>
       </div>
 
       <div class="phone-ui__stats-section">
         <div class="phone-ui__stats">
           <div class="phone-ui__stat">
-            <span>Streak</span>
+            <span>{content.gymgoals.streak}</span>
             <strong>7</strong>
           </div>
 
           <div class="phone-ui__stat">
-            <span>Record</span>
+            <span>{content.gymgoals.record}</span>
             <strong>42</strong>
           </div>
         </div>
@@ -51,7 +55,7 @@ const { caption } = Astro.props;
             <span></span>
             <span></span>
           </div>
-          <div class="phone-ui__done">Done</div>
+          <div class="phone-ui__done">{content.gymgoals.done}</div>
         </article>
 
         <article class="phone-ui__exercise">
@@ -59,7 +63,7 @@ const { caption } = Astro.props;
             <span></span>
             <span></span>
           </div>
-          <div class="phone-ui__done">Done</div>
+          <div class="phone-ui__done">{content.gymgoals.done}</div>
         </article>
 
         <article class="phone-ui__exercise">
@@ -67,7 +71,7 @@ const { caption } = Astro.props;
             <span></span>
             <span></span>
           </div>
-          <div class="phone-ui__done">Done</div>
+          <div class="phone-ui__done">{content.gymgoals.done}</div>
         </article>
 
         <article class="phone-ui__exercise">
@@ -75,7 +79,7 @@ const { caption } = Astro.props;
             <span></span>
             <span></span>
           </div>
-          <div class="phone-ui__done">Done</div>
+          <div class="phone-ui__done">{content.gymgoals.done}</div>
         </article>
 
         <article class="phone-ui__exercise">
@@ -83,7 +87,7 @@ const { caption } = Astro.props;
             <span></span>
             <span></span>
           </div>
-          <div class="phone-ui__done">Done</div>
+          <div class="phone-ui__done">{content.gymgoals.done}</div>
         </article>
       </div>
     </div>

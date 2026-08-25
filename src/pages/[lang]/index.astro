@@ -106,7 +106,6 @@ const profileUrl = Astro.site
       <div class="other-roles-heading">
         <div>
           <h3>{content.home.allRolesTitle}</h3>
-          <p>{content.home.allRolesBody}</p>
         </div>
       </div>
 
@@ -136,7 +135,7 @@ const profileUrl = Astro.site
 
       <div class="project-feature">
         <div class="project-feature__visual">
-          <PhoneMockup caption={content.gymgoalsPage.conceptualPreview} />
+          <PhoneMockup lang={lang} caption={content.gymgoalsPage.conceptualPreview} />
         </div>
         <div class="project-feature__copy">
           <div class="project-feature__topline">

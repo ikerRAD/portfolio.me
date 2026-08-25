@@ -6,56 +6,49 @@
     "experienceTitle": "Experiencia — Iker Pintado García",
     "experienceDescription": "Trayectoria profesional de Iker Pintado García en backend, sistemas distribuidos, procesamiento de datos, producto y plataformas de alta demanda.",
     "projectsTitle": "Proyectos — Iker Pintado García",
-    "projectsDescription": "Aplicaciones y proyectos personales de Iker Pintado García, incluyendo Gymgoals y otros experimentos de producto.",
+    "projectsDescription": "Aplicaciones y proyectos personales de Iker Pintado García, incluyendo Gymgoals, proyectos backend y de datos y otros experimentos de producto.",
     "gymgoalsTitle": "Gymgoals — Proyecto Android de Iker Pintado García",
-    "gymgoalsDescription": "Gymgoals es una aplicación Android para crear, gestionar y realizar entrenamientos, desarrollada por Iker Pintado García como proyecto personal.",
-    "aboutTitle": "Sobre mí — Iker Pintado García",
-    "aboutDescription": "Cómo trabaja Iker Pintado García, su evolución hacia el liderazgo técnico y los intereses que hay detrás del perfil profesional.",
-    "cvTitle": "CV — Iker Pintado García",
-    "cvDescription": "Descarga el currículum resumido de Iker Pintado García o consulta una visión rápida de su perfil profesional."
+    "gymgoalsDescription": "Gymgoals es una aplicación Android para crear, gestionar y realizar entrenamientos, desarrollada por Iker Pintado García como proyecto personal."
   },
   "nav": {
     "home": "Inicio",
     "experience": "Experiencia",
-    "projects": "Proyectos",
-    "about": "Sobre mí",
-    "cv": "CV"
+    "projects": "Proyectos"
   },
   "common": {
     "skip": "Saltar al contenido",
     "downloadCv": "Descargar CV",
-    "linkedin": "Conectar en LinkedIn",
+    "linkedin": "Hablemos en LinkedIn",
+    "email": "Escríbeme por email",
+    "emailCopyLabel": "Copiar dirección de email",
+    "emailCopy": "Copiar email",
     "viewExperience": "Ver toda la experiencia",
     "viewProjects": "Ver todos los proyectos",
     "viewProject": "Ver proyecto",
     "googlePlay": "Ver en Google Play",
     "backToProjects": "Volver a proyectos",
     "lastUpdated": "Perfil actualizado",
-    "present": "Actualidad",
-    "externalLink": "Se abre en una pestaña nueva",
     "themeLight": "Usar tema claro",
     "themeDark": "Usar tema oscuro",
     "menu": "Abrir navegación",
     "language": "Idioma",
-    "readMore": "Profundizar",
-    "selected": "Selección",
-    "inProgress": "En curso",
-    "archived": "Archivado",
-    "published": "Publicado"
+    "primaryNavigation": "Navegación principal",
+    "mobileNavigation": "Navegación móvil"
   },
   "home": {
-    "eyebrow": "Software engineer · España",
+    "eyebrow": "Ingeniero de Software · España",
     "role": "Senior Software Engineer",
-    "specialty": "Backend & Distributed Systems",
+    "specialty": "Backend & Datos",
     "intro": [
       "Construyo productos y sistemas backend fiables con Python, Java y tecnologías distribuidas.",
-      "Me gusta asumir el recorrido completo: entender una necesidad, convertirla en una solución mantenible, llevarla a producción y seguir mejorándola con contexto de producto."
+      "A pesar de estar especializado en backend y datos, también me involucro en el frontend y en la experiencia de usuario cuando el proyecto lo requiere.",
+      "Me gusta asumir el recorrido completo: entender una necesidad, diseñar una solución mantenible, llevarla a producción y seguir mejorándola con contexto de producto."
     ],
-    "leadership": "Mi trabajo ha ido creciendo desde la implementación hacia el diseño técnico, la coordinación y la propiedad de servicios: una evolución natural hacia el liderazgo técnico sin alejarme del código.",
-    "availability": "Con base en España · abierto a contextos europeos",
-    "currentKicker": "Ahora",
+    "leadership": "Mi trabajo abarca la implementación, el diseño técnico, la coordinación y la propiedad de servicios.",
+    "availability": "Con base en España · abierto a contextos internacionales",
+    "currentKicker": "Lo más reciente",
     "currentTitle": "Producto, datos y dispositivos conectados",
-    "currentBody": "Participo en el lanzamiento de un producto propio de teleasistencia desde una fase temprana hasta su despliegue progresivo. Dentro del equipo de análisis de datos, trabajo sobre servicios, flujos y herramientas internas que convierten la información generada por dispositivos conectados en producto útil.",
+    "currentBody": "Participo en el lanzamiento de un producto propio de teleasistencia desde una fase temprana hasta su despliegue progresivo. Dentro del equipo de análisis de datos, trabajo sobre servicios, flujos de datos y herramientas internas que convierten la información generada por dispositivos conectados en producto útil.",
     "currentPoints": [
       {
         "title": "Propiedad end-to-end",
@@ -67,108 +60,50 @@
       },
       {
         "title": "Contexto de producto",
-        "text": "Decisiones técnicas conectadas con personas usuarias y stakeholders."
+        "text": "Decisiones técnicas conectadas con usuarios y stakeholders."
+      },
+      {
+        "title": "Resolver retos técnicos",
+        "text": "Tomar decisiones técnicas y convertir problemas abiertos en soluciones sólidas durante la construcción de un producto desde cero."
       }
     ],
     "selectedKicker": "Experiencia",
-    "selectedTitle": "Trabajo que une producto y sistemas",
-    "selectedBody": "He trabajado en banca, plataformas de alto tráfico, productos conectados, IA aplicada y entornos de datos. Cada etapa aporta una pieza distinta; las más recientes muestran mejor cómo trabajo hoy.",
+    "selectedTitle": "Backend, datos y producto en contexto",
+    "selectedBody": "He trabajado en banca, plataformas de alto tráfico, productos conectados, IA aplicada y entornos de datos. Cada etapa aporta una pieza distinta; todas ellas dan forma a cómo trabajo hoy.",
     "allRolesTitle": "Una trayectoria, distintos contextos",
-    "allRolesBody": "Todas las etapas tienen peso: desde preparar datos para una primera versión de producto hasta operar plataformas batch o construir herramientas internas para servicios conectados.",
     "projectsKicker": "Proyectos personales",
     "projectsTitle": "Construir también por curiosidad",
-    "projectsBody": "Fuera del trabajo mantengo proyectos pequeños para aprender, probar ideas y seguir creando producto sin necesidad de convertir cada experimento en una startup.",
+    "projectsBody": "Fuera del trabajo principal mantengo algunos proyectos para aprender y practicar distintas tecnologías, probar ideas y seguir creando producto sin necesidad de convertir cada experimento en un gran proyecto.",
     "principlesKicker": "Cómo trabajo",
-    "principlesTitle": "Autonomía sin perder contexto",
-    "principlesBody": "Me siento cómodo tomando decisiones y avanzando por mi cuenta, pero procuro que cada solución encaje con el equipo, el producto y la vida real del sistema.",
+    "principlesTitle": "Autonomía sin entrar en una burbuja",
+    "principlesBody": "Me gusta avanzar con independencia, tomar decisiones y hacerme responsable del resultado, pero sin perder de vista al equipo, al producto ni a las personas que van a usar o mantener lo que construyo.",
     "principles": [
       {
         "title": "Autónomo",
-        "text": "Investigo, propongo y llevo las tareas hasta producción, pidiendo contexto cuando cambia la decisión."
+        "text": "Investigo, propongo y llevo las tareas hasta producción, pero sé cuándo contrastar una decisión antes de seguir."
       },
       {
         "title": "Pragmático",
-        "text": "Prefiero una solución clara y sostenible a una arquitectura más llamativa de lo necesario."
+        "text": "Busco soluciones claras, mantenibles y proporcionadas al problema, evitando complejidad que no aporte valor real."
       },
       {
         "title": "Cuidadoso",
-        "text": "Me importan los detalles que sostienen un servicio: pruebas, mantenibilidad, observabilidad y una buena experiencia de uso."
+        "text": "Me importan los detalles que hacen que un sistema aguante bien con el tiempo: pruebas, observabilidad, mantenibilidad y una buena experiencia de uso."
       }
     ],
-    "aboutKicker": "Más allá del puesto",
-    "aboutTitle": "Software como razonamiento y creatividad",
-    "aboutBody": "Para mí, programar es un ejercicio mental excelente y una forma de plasmar ideas mediante una mezcla de conocimiento y creatividad. También disfruto del deporte, los deportes de combate, construir aplicaciones móviles por hobby y perderme de vez en cuando en Minecraft o Pokémon.",
-    "aboutLink": "Conocerme un poco mejor"
-  },
-  "experiencePage": {
-    "kicker": "Experiencia profesional",
-    "title": "Sistemas distintos, la misma forma de trabajar",
-    "intro": "Mi trayectoria combina backend, datos, plataformas distribuidas y producto. El hilo común es trabajar con suficiente contexto para no limitarme a implementar una tarea aislada.",
-    "timelineLabel": "Cronología profesional",
-    "stackKicker": "Tecnología en contexto",
-    "stackTitle": "Herramientas, no un ranking",
-    "stackBody": "No utilizo porcentajes de dominio. Estas tecnologías aparecen asociadas a los problemas en los que las he aplicado y al tipo de responsabilidad que he asumido.",
-    "educationKicker": "Formación",
-    "educationTitle": "La base académica, en segundo plano",
-    "educationBody": "La experiencia profesional es hoy la parte principal de mi perfil. Mantengo la formación aquí como contexto, no como argumento central."
-  },
-  "projectsPage": {
-    "kicker": "Proyectos personales",
-    "title": "Ideas pequeñas que me obligan a construir de verdad",
-    "intro": "Mis proyectos personales no intentan competir con el trabajo profesional. Son un espacio para aprender, mantener la curiosidad y recorrer por mi cuenta las decisiones de producto, desarrollo y publicación.",
-    "featuredKicker": "Proyecto principal",
-    "featuredTitle": "Un proyecto pequeño que llegó a Google Play",
-    "featuredBody": "Una aplicación Android local-first para crear, gestionar y realizar entrenamientos, con seguimiento de rachas. Nació durante mi Erasmus y siguió creciendo como proyecto personal publicado en Google Play.",
-    "experimentsKicker": "Otros experimentos",
-    "experimentsTitle": "En progreso o ya archivados",
-    "experimentsBody": "También conservo proyectos más pequeños. Algunos están empezando; otros ya cumplieron su función de aprendizaje y no necesitan aparentar estar vivos."
-  },
-  "gymgoalsPage": {
-    "kicker": "Proyecto personal · Android",
-    "title": "Gymgoals",
-    "lead": "Crear, gestionar y realizar entrenamientos con una aplicación sencilla que también recuerda algo importante: la constancia.",
-    "status": "Disponible en Google Play",
-    "originKicker": "Origen",
-    "originTitle": "De proyecto universitario a hobby mantenido",
-    "originBody": [
-      "Gymgoals nació durante mi Erasmus como proyecto universitario. Después decidí conservarlo, publicarlo y seguir tocándolo por mi cuenta.",
-      "No lo presento como una aplicación técnicamente revolucionaria. Su valor está en haber recorrido el ciclo completo: pensar una utilidad, construirla, publicarla y mantenerla sin que exista una obligación profesional detrás."
-    ],
-    "featuresKicker": "Qué permite hacer",
-    "featuresTitle": "Una base clara para entrenar",
-    "features": [
-      "Crear y organizar entrenamientos con sus ejercicios.",
-      "Gestionar los ejercicios incluidos en cada entrenamiento.",
-      "Ejecutar los entrenamientos desde la propia aplicación.",
-      "Realizar un seguimiento de la racha de entrenamiento."
-    ],
-    "technicalKicker": "Decisiones actuales",
-    "technicalTitle": "Sencillo, local y deliberadamente pequeño",
-    "technicalBody": "La versión actual está desarrollada en Java, utiliza vistas XML y mantiene los datos en el dispositivo. Es una base directa, fácil de entender y suficiente para la primera versión del producto.",
-    "learningKicker": "Lo que representa",
-    "learningTitle": "Aprender haciendo, sin adornar la complejidad",
-    "learningBody": "El proyecto me sirve para mantener contacto con el desarrollo Android y para experimentar con decisiones propias de producto. Una futura modernización puede llegar, pero la web describe lo que existe hoy, no una promesa de migración.",
-    "privacyNote": "La ficha pública de Google Play indica que la aplicación no recopila ni comparte datos.",
-    "conceptualPreview": "Representación conceptual de la interfaz; puede sustituirse por capturas reales."
-  },
-  "aboutPage": {
-    "kicker": "Sobre mí",
-    "title": "Me gusta entender lo suficiente para construir con criterio",
-    "intro": "Soy un ingeniero de software orientado a backend, pero no me interesa trabajar dentro de una frontera artificial. Cuando el producto lo necesita, puedo moverme entre APIs, datos, interfaces internas, despliegues y operación.",
-    "quote": "Desarrollar software es un excelente ejercicio mental y, al mismo tiempo, una forma de plasmar lo que quieres hacer mediante una mezcla de conocimiento y creatividad.",
-    "valuesKicker": "Forma de trabajar",
-    "valuesTitle": "Tres palabras que intento respaldar con hechos",
-    "leadershipKicker": "Evolución profesional",
-    "leadershipTitle": "Más responsabilidad antes que más título",
-    "leadershipBody": [
-      "Mis responsabilidades han ido ampliándose desde la implementación hacia el diseño técnico, la priorización, la coordinación de entregas, la producción y la relación con stakeholders.",
-      "Veo el liderazgo técnico como la continuación natural de ese recorrido: ayudar a que las decisiones sean mejores, que el equipo avance con claridad y que el software sobreviva a su primera entrega."
-    ],
-    "outsideKicker": "Fuera del trabajo",
-    "outsideTitle": "No todo tiene que convertirse en una línea del CV",
-    "outsideBody": "El desarrollo móvil es uno de mis hobbies, no solo una habilidad profesional. También practico deporte y me interesan los deportes de combate. Cuando quiero desconectar, Minecraft y Pokémon siguen teniendo sitio: construir, explorar y optimizar parecen perseguirme incluso fuera del editor.",
+    "contextLabel": "Tecnologías principales",
+    "visual": {
+      "eyebrow": "De una idea a producción",
+      "lines": [
+        "Backend",
+        "Datos",
+        "Producto"
+      ],
+      "caption": "Construir · desplegar · evolucionar",
+      "alt": "Composición editorial asimétrica sobre backend, datos y producto"
+    },
     "languagesKicker": "Idiomas",
-    "languagesTitle": "Trabajo en más de un contexto",
+    "languagesTitle": "Contexto compartido, en más de un idioma",
     "languages": [
       {
         "name": "Español",
@@ -184,35 +119,85 @@
       }
     ]
   },
-  "cvPage": {
-    "kicker": "Versión resumida",
-    "title": "El CV cuando necesitas ir directo al grano",
-    "intro": "Esta web ofrece contexto y espacio para profundizar. El PDF mantiene el formato tradicional para procesos que necesitan una lectura rápida o un documento adjunto.",
-    "downloadTitle": "Currículum de Iker Pintado García",
-    "downloadBody": "La descarga se resuelve según el idioma configurado. Si no existe un PDF para esta versión, el sitio utiliza el fallback definido en los datos del proyecto.",
-    "currentFile": "Documento disponible actualmente en inglés.",
-    "summaryKicker": "En una lectura rápida",
-    "summaryTitle": "Backend, datos y responsabilidad end-to-end",
-    "summaryPoints": [
-      "Experiencia con Python y Java en productos, banca y plataformas de alta demanda.",
-      "Sistemas distribuidos, procesamiento batch y flujos de datos con tecnologías como Spark, Kafka, Redis y Kubernetes.",
-      "Responsabilidad creciente en diseño técnico, pruebas, despliegue, producción y coordinación.",
-      "Experiencia adicional en producto, interfaces internas, IA aplicada y desarrollo móvil."
+  "experiencePage": {
+    "kicker": "Experiencia profesional",
+    "title": "Sistemas distintos, la misma forma de trabajar",
+    "intro": "Mi experiencia combina backend, datos y sistemas distribuidos con una constante: construir soluciones que terminan usándose, operándose y evolucionando en producción.",
+    "timelineLabel": "Cronología profesional",
+    "stackKicker": "Tecnología en contexto",
+    "stackTitle": "Herramientas, no un ranking",
+    "stackBody": "No utilizo porcentajes de dominio. Aquí recojo las tecnologías que más peso han tenido a lo largo de mi experiencia, sin pretender hacer una lista completa de todo lo que he utilizado.",
+    "educationKicker": "Formación",
+    "educationTitle": "La base académica; el punto de partida",
+    "educationBody": "La experiencia profesional ocupa hoy el centro de mi perfil, pero la formación sigue siendo una parte relevante del recorrido que me ha llevado hasta aquí y refleja también algunas de las inquietudes que han ido apareciendo por el camino.",
+    "coreAssociationsLabel": "Tecnologías principales",
+    "academicDetailsLabel": "Detalles académicos",
+    "additionalLearningLabel": "Formación complementaria destacada"
+  },
+  "projectsPage": {
+    "kicker": "Proyectos personales",
+    "title": "Ideas pequeñas que me empujan a construir de verdad",
+    "intro": "Mis proyectos personales son un espacio para aprender, probar tecnologías e ideas con libertad y llevar después ese aprendizaje a mi trabajo profesional. También me permiten recorrer por mi cuenta decisiones de producto, desarrollo y publicación.",
+    "featuredKicker": "Proyecto destacado",
+    "featuredTitle": "Un proyecto pequeño que llegó a Google Play",
+    "featuredBody": "Una aplicación Android local-first para crear, gestionar y realizar entrenamientos, con seguimiento de rachas. Nació durante mi Erasmus y siguió creciendo como proyecto personal publicado en Google Play.",
+    "experimentsKicker": "Otros proyectos relevantes",
+    "experimentsTitle": "Proyectos técnicos y experimentos",
+    "experimentsBody": "Aquí conviven proyectos completos de backend y datos con ideas más tempranas o archivadas. No todos tienen el mismo alcance, pero cada uno representa una forma distinta de aprender, diseñar y construir."
+  },
+  "gymgoalsPage": {
+    "kicker": "Proyecto personal · Android",
+    "title": "Gymgoals",
+    "lead": "Crear, gestionar y realizar entrenamientos con una aplicación sencilla que también recuerda algo importante: la constancia.",
+    "status": "Disponible en Google Play",
+    "originKicker": "Origen",
+    "originTitle": "De proyecto universitario a hobby mantenido",
+    "originBody": [
+      "Gymgoals nació durante mi Erasmus como proyecto fruto de un trabajo universitario. Debido a que me gustó la idea y las tecnologías involucradas, decidí conservarlo, publicarlo y seguir mejorándolo por mi cuenta.",
+      "No lo presento como una aplicación técnicamente revolucionaria. Su valor está en haber recorrido el ciclo completo: pensar una utilidad, construirla, publicarla y mantenerla sin que exista una obligación profesional detrás.",
+      "A día de hoy, cuando encuentro un espacio, sigo añadiendo mejoras y actualizaciones aplicando los nuevos conocimientos que voy adquiriendo. Actualmente, el backlog de la aplicación reúne más de 50 ideas de mejora. Algunas ya están preparadas para incluirse en futuras actualizaciones y otras siguen pendientes de desarrollo."
     ],
-    "websiteNote": "Para una visión más completa, la sección de experiencia explica el contexto de cada etapa sin convertir la web en una copia del PDF."
+    "featuresKicker": "Qué permite hacer",
+    "featuresTitle": "Una base clara para entrenar",
+    "features": [
+      "Crear y organizar entrenamientos semanales con sus ejercicios.",
+      "Gestionar los ejercicios incluidos en cada entrenamiento.",
+      "Ejecutar los entrenamientos desde la propia aplicación en el mismo día que son asignados.",
+      "Realizar un seguimiento de la racha de entrenamiento."
+    ],
+    "technicalKicker": "Decisiones actuales",
+    "technicalTitle": "Sencillo, local y deliberadamente pequeño",
+    "technicalBody": "La versión actual está desarrollada en Java, utiliza vistas XML y guarda los datos en local. La idea es migrar a tecnologías y patrones más modernos a medida que el proyecto crezca y se mantenga, pero sin comprometer el proceso de aprendizaje y la capacidad de experimentar con nuevas ideas.",
+    "learningKicker": "Lo que representa",
+    "learningTitle": "Aprender haciendo, sin adornar la complejidad",
+    "learningBody": "Gymgoals es también mi espacio para seguir experimentando con Android, producto y UX, probar ideas por mi cuenta y aprender sin depender de las necesidades de un proyecto profesional.",
+    "privacyNote": "La aplicación no recopila ni comparte datos. Mantiene todos los datos en local y no requiere registro ni conexión a internet para funcionar, permitiendo que el usuario pueda usarla de forma completamente privada.",
+    "conceptualPreview": "Representación conceptual de la interfaz; no representa capturas reales."
   },
   "skills": {
     "core": [
       "Python",
       "Java",
       "SQL",
+      "NoSQL",
       "FastAPI / Django",
+      "Dash",
+      "NumPy / Pandas",
       "Apache Spark",
       "Kafka",
       "Kubernetes",
       "Redis",
       "Sistemas distribuidos",
-      "Plataformas de datos"
+      "Plataformas de datos",
+      "CI/CD",
+      "Angular",
+      "Android",
+      "WebSockets",
+      "MQTT",
+      "APIs REST",
+      "GraphQL",
+      "Grafana",
+      "AWS"
     ],
     "groups": [
       {
@@ -224,7 +209,10 @@
           "Django",
           "Flask",
           "REST",
-          "GraphQL"
+          "GraphQL",
+          "Strawberry",
+          "WebSockets",
+          "gRPC"
         ]
       },
       {
@@ -237,7 +225,10 @@
           "ClickHouse",
           "MongoDB",
           "PostgreSQL",
-          "Redis"
+          "Redis",
+          "Apache Airflow",
+          "NumPy / Pandas",
+          "MQTT"
         ]
       },
       {
@@ -249,7 +240,10 @@
           "Jenkins",
           "CI/CD",
           "Grafana",
-          "AWS"
+          "AWS",
+          "Azure",
+          "Helm",
+          "Portainer"
         ]
       },
       {
@@ -259,8 +253,9 @@
           "Angular",
           "JavaScript",
           "Android",
-          "WebSockets",
-          "MQTT"
+          "Astro",
+          "React",
+          "Jetpack Compose"
         ]
       }
     ]
@@ -270,31 +265,30 @@
       "id": "vivelibre",
       "company": "ViveLibre",
       "role": "Senior Software Engineer",
-      "start": "2025-10",
+      "start": "2025-11",
       "end": null,
-      "period": "Oct 2025 — actualidad",
+      "period": "Nov 2025 — actualidad",
       "featured": true,
       "homeSummary": "Producto propio de teleasistencia, flujos de datos y herramientas internas para dispositivos conectados.",
       "summary": "Formo parte del equipo de análisis de datos durante el lanzamiento progresivo de un producto propio de teleasistencia. Trabajo sobre servicios, flujos y herramientas internas relacionadas con la información generada por dispositivos conectados.",
       "highlights": [
         "Trabajo con propiedad end-to-end sobre los servicios en los que participo: diseño, desarrollo, pruebas, despliegue, mantenimiento, incidencias y evolución.",
-        "Desarrollé junto a otro compañero herramientas internas para interactuar con dispositivos conectados mediante servicios en tiempo real e integraciones con otros sistemas.",
-        "Propuse la adopción de Grafana y construí dashboards sobre ClickHouse para sustituir visualizaciones menos potentes y facilitar el análisis operativo de los datos.",
-        "Rediseñé por completo una interfaz interna con foco en mantenibilidad, componentes reutilizables y experiencia de uso.",
+        "Desarrollé junto a un equipo herramientas internas para interactuar con dispositivos conectados mediante servicios en tiempo real e integraciones con otros sistemas.",
+        "Propuse la adopción de Grafana y construí dashboards sobre ClickHouse para sustituir y centralizar visualizaciones menos potentes y facilitar el análisis operativo de los datos.",
+        "Rediseñé por completo la interfaz interna de nuestra herramienta más utilizada con foco en mantenibilidad, componentes reutilizables y experiencia de uso.",
         "Establecí la base inicial de testing con pytest en varios servicios, aplicando una estrategia incremental sobre el código nuevo o modificado.",
         "Participo en decisiones técnicas, priorización, revisión de código, coordinación de entregas y conversación directa con stakeholders."
       ],
       "metrics": [
         {
           "value": "~90%",
-          "label": "cobertura en la aplicación interna basada en Dash"
+          "label": "cobertura en los repositorios críticos, partiendo de un código base sin pruebas"
         },
         {
-          "value": "~60%",
-          "label": "cobertura en varios servicios backend"
+          "value": "~70%",
+          "label": "reducción estimada del número de tareas manuales en flujos internos mediante automatización y nuevas herramientas"
         }
       ],
-      "metricNote": "Coberturas aproximadas; el backend se mejora de forma incremental sobre los componentes que evolucionan.",
       "technologies": [
         "Python",
         "Java",
@@ -315,17 +309,16 @@
       "company": "BBVA Technology",
       "role": "Software Engineer III",
       "start": "2024-04",
-      "end": "2025-10",
-      "period": "Abr 2024 — Oct 2025",
+      "end": "2025-11",
+      "period": "Abr 2024 — Nov 2025",
       "featured": true,
-      "homeSummary": "Framework batch propio con Java y Spark, conectores extensibles y operación de entornos de ejecución.",
-      "summary": "Contribuí de forma transversal a LRBA, una arquitectura batch propia basada en Java y Apache Spark para ejecutar procesos configurables de lectura, transformación y escritura en un entorno bancario.",
+      "homeSummary": "Desarrollo y evolución de LRBA, un framework batch propio basado en Java y Spark, con responsabilidad también sobre la infraestructura y los entornos de ejecución.",
+      "summary": "Contribuí al desarrollo y evolución de LRBA, un framework y ecosistema batch propio basado en Java y Apache Spark para ejecutar procesos configurables de lectura, transformación y escritura en un entorno bancario.",
       "highlights": [
-        "Desarrollé conectores genéricos para leer y escribir ficheros binarios desde almacenamiento de objetos sin depender de su formato.",
-        "Diseñé una capa de autenticación configurable y extensible para conectores de APIs, con soporte inicial para client credentials y bearer tokens.",
-        "Trabajé en distintas áreas del framework y sus entornos, dentro de una plataforma cuyo número de procesos gestionados crecía aproximadamente un 20% anual.",
-        "Me convertí en una referencia práctica para la API Flask utilizada por otros servicios del banco para gestionar jobs y ejecuciones.",
-        "Validé cambios mediante pruebas unitarias, integración, entornos previos y procesos de prueba antes de despliegues espaciados.",
+        "Diseñé y desarrollé conectores genéricos para leer y escribir ficheros binarios desde almacenamiento de objetos remoto sin depender de su formato.",
+        "Diseñé una capa de autenticación OAuth 2.0 configurable y extensible para conectores de APIs, con soporte inicial para client credentials y bearer tokens.",
+        "Trabajé en distintas áreas del framework y su ecosistema, dentro de una plataforma cuyo número de procesos gestionados crecía aproximadamente un 20% anual.",
+        "Asumí un papel de referencia dentro del equipo para la API Flask utilizada por otros servicios del banco para gestionar jobs y ejecuciones, además de otros desarrollos en Python.",
         "Participé en guardias y soporte de producción: diagnóstico, ajustes de configuración, intervenciones urgentes en Kubernetes con ArgoCD y coordinación entre equipos."
       ],
       "metrics": [
@@ -334,18 +327,19 @@
           "label": "crecimiento anual del número de procesos gestionados"
         },
         {
-          "value": "≤24 h",
-          "label": "duración máxima prevista para los jobs batch"
+          "value": "~50%",
+          "label": "reducción de la intervención manual en despliegues y gestión de entornos mediante automatización"
         }
       ],
-      "metricNote": "Las cifras describen el contexto de la plataforma, no el rendimiento de una única funcionalidad.",
       "technologies": [
         "Java",
         "Apache Spark",
+        "Go",
         "Flask",
         "Django",
         "MongoDB",
         "Kubernetes",
+        "Helm",
         "ArgoCD",
         "Jenkins",
         "REST",
@@ -356,19 +350,29 @@
       "id": "acciona",
       "company": "Acciona · Prime IT",
       "role": "Software Engineer",
-      "start": "2023-09",
+      "start": "2023-08",
       "end": "2024-04",
-      "period": "Sep 2023 — Abr 2024",
+      "period": "Ago 2023 — Abr 2024",
       "featured": false,
-      "homeSummary": "MVP end-to-end de visión artificial, edge computing, IA aplicada y procesos ETL.",
-      "summary": "Construí MVP técnicos que combinaban software, dispositivos edge, visión artificial, IA generativa, IoT y procesamiento de datos.",
+      "homeSummary": "Desarrollo y evolución de proyectos relacionados con visión artificial, edge computing, IA aplicada y procesos ETL.",
+      "summary": "Desarrollo y evolución de proyectos relacionados con visión artificial, edge computing, IA aplicada y procesos ETL.",
       "highlights": [
         "Me responsabilicé del software completo de un dispositivo edge para analizar carreteras mediante segmentación semántica, detección y clasificación de grietas y procesamiento con OpenCV.",
-        "Investigué, parametricé e integré modelos desarrollados con TensorFlow y PyTorch para Raspberry Pi y NVIDIA Jetson Nano, sin atribuirme el entrenamiento original de todos ellos.",
-        "Participé en un onboarding accesible con un chatbot basado en GPT-4, limitado a un conjunto controlado de posibles preguntas.",
-        "Desarrollé procesos ETL en Python que extraían datos desde scraping, Excel, APIs y bases de datos para transformarlos y almacenarlos en PostgreSQL."
+        "Investigué, parametricé e integré modelos desarrollados con TensorFlow y PyTorch para Raspberry Pi y NVIDIA Jetson Nano.",
+        "Participé en la creación de una web de onboarding accesible con un chatbot basado en GPT-4, limitado a un conjunto controlado de posibles preguntas.",
+        "Desarrollé procesos ETL en Python que extraían datos desde scraping, Excel, APIs y bases de datos para transformarlos y almacenarlos en PostgreSQL. A su vez, estos datos aprovisionaban dashboards de Grafana y se exponían mediante APIs REST.",
+        "Diseñé y desarrollé la arquitectura y el modelo de datos de un sistema en Django para orquestar registros documentales sobre distintas blockchains, con jobs configurables, ejecución periódica de transacciones, agrupación mediante árboles de Merkle para garantizar la trazabilidad de los documentos y monitorización asíncrona de su estado."
       ],
-      "metrics": [],
+      "metrics": [
+        {
+          "value": "~4.25 FPS",
+          "label": "procesamiento por un Jetson Nano segmentando carreteras y clasificando grietas en tiempo real"
+        },
+        {
+          "value": "10K+",
+          "label": "transacciones blockchain programadas y monitorizadas en el primer trimestre de despliegue de la plataforma documental"
+        }
+      ],
       "technologies": [
         "Python",
         "Java",
@@ -377,35 +381,40 @@
         "YOLO",
         "OpenCV",
         "PostgreSQL",
-        "MQTT",
         "Raspberry Pi",
-        "Jetson Nano"
+        "Jetson Nano",
+        "Angular",
+        "Django",
+        "Blockchain"
       ]
     },
     {
       "id": "fever",
       "company": "Fever",
       "role": "Software Engineer",
-      "start": "2023-02",
+      "start": "2023-01",
       "end": "2023-08",
-      "period": "Feb 2023 — Ago 2023",
+      "period": "Ene 2023 — Ago 2023",
       "featured": false,
-      "homeSummary": "Backend de una plataforma de alto tráfico, servicios internos, permisos, teléfonos y localización.",
-      "summary": "Trabajé principalmente en el backend del monolito principal y en varios microservicios periféricos, con contribuciones puntuales al frontend en Angular.",
+      "homeSummary": "Backend de una plataforma de alto tráfico. Desarrollo de nuevas features, evolución de producto y mantenimiento end-to-end.",
+      "summary": "Desarrollo de un backend de una plataforma de alto tráfico basado en un monolito principal y en varios microservicios periféricos, con contribuciones puntuales al frontend en Angular.",
       "highlights": [
-        "Implementé el sistema de gestión de teléfonos de usuario: alta, eliminación, códigos de país, unicidad y verificación mediante OTP por SMS.",
-        "Desarrollé funcionalidad de gestión de usuarios y permisos para el backoffice basado en Django.",
-        "Mejoré un job de sitemap que tardaba demasiado y omitía algunas URLs traducidas.",
-        "Añadí soporte para catalán en la aplicación.",
+        "Diseñé e implementé el sistema de gestión de teléfonos de usuario: alta, eliminación, códigos de país, unicidad y verificación mediante OTP por SMS.",
+        "Desarrollé un sistema de gestión de usuarios y permisos para los distintos servicios internos basado en Django Admin.",
+        "Rediseñé el proceso de generación del sitemap para reducir el número de queries, cachear datos reutilizables y cubrir correctamente todas las variantes idiomáticas, reduciendo su tiempo de ejecución de ~60 s a ~10 s.",
+        "Extendí la capa de internacionalización de la aplicación para incorporar nuevos idiomas y garantizar su propagación consistente en contenidos, rutas y funcionalidades asociadas.",
         "Trabajé con componentes asíncronos y orientados a eventos dentro de una plataforma con más de un millón de operaciones diarias de distintos tipos."
       ],
       "metrics": [
         {
-          "value": "1 M+",
-          "label": "operaciones diarias en el conjunto de la plataforma"
+          "value": "1M+",
+          "label": "operaciones diarias en el conjunto de la plataforma corporativa"
+        },
+        {
+          "value": "50K+",
+          "label": "teléfonos de usuarios verificados gestionados por el sistema que desarrollé en la primera semana de despliegue"
         }
       ],
-      "metricNote": "La escala corresponde al conjunto de la plataforma, no exclusivamente a los servicios en los que participé.",
       "technologies": [
         "Python",
         "Django",
@@ -428,15 +437,21 @@
       "end": "2022-12",
       "period": "Dic 2021 — Dic 2022",
       "featured": false,
-      "homeSummary": "Primera versión de un producto de marketing basado en personalidad, intereses implícitos y selección semántica de imágenes.",
-      "summary": "Participé en la primera versión del producto de una startup orientada a inferir intereses implícitos y seleccionar imágenes para campañas de marketing.",
+      "homeSummary": "Primera versión de un producto de IA destinado al marketing basado en personalidad, intereses implícitos y selección semántica de imágenes.",
+      "summary": "Participé en la primera versión de un producto de IA de una startup, orientado al marketing y basado en personalidad, intereses implícitos y selección semántica de imágenes.",
       "highlights": [
-        "Preparé y validé datos procedentes de encuestas que combinaban resultados del modelo Big Five con preguntas sobre gustos personales.",
+        "Preparé y validé datos procedentes de encuestas que combinaban resultados del modelo Big Five con preguntas de texto abierto sobre gustos personales.",
         "Limpié variables procesadas y redundantes para mejorar la calidad del dataset utilizado durante el desarrollo y la validación.",
         "Contribuí a un modelo de deep learning pensado para inferir intereses útiles en campañas, especialmente dentro del ecosistema de Facebook.",
-        "Desarrollé una aplicación que seleccionaba imágenes a partir de palabras y conceptos abstractos utilizando recursos semánticos como WordNet."
+        "Desarrollé una aplicación que seleccionaba imágenes a partir de palabras y conceptos abstractos utilizando recursos semánticos como WordNet.",
+        "Participé en testing A/B comparando distintos modelos entre sí y entre prácticas de marketing tradicionales, con métricas de conversión y engagement como referencia para la evolución del producto."
       ],
-      "metrics": [],
+      "metrics": [
+        {
+          "value": "~7%",
+          "label": "de incremento en el CR (Conversion Rate) de campañas A/B con los modelos de IA con mejor desempeño frente a prácticas tradicionales en experimentos de tamaño pequeño"
+        }
+      ],
       "technologies": [
         "Python",
         "TensorFlow",
@@ -447,6 +462,13 @@
       ]
     }
   ],
+  "gymgoals": {
+    "home": "Inicio",
+    "training": "Entrenamiento",
+    "streak": "Racha",
+    "record": "Record",
+    "done": "Hecho"
+  },
   "projects": [
     {
       "id": "gymgoals",
@@ -455,48 +477,93 @@
       "status": "Publicado",
       "featured": true,
       "summary": "Crea, gestiona y realiza entrenamientos mientras registra tu constancia mediante rachas.",
-      "detail": "Proyecto local-first desarrollado en Java con vistas XML. Nació durante mi Erasmus y continuó como hobby hasta publicarse en Google Play.",
+      "detail": "Proyecto local-first desarrollado en Java con vistas XML. Nació durante mi estancia en el programa Erasmus y continuó como hobby hasta publicarse en Google Play. A día de hoy, cuando encuentro un espacio, sigo trabajando en la aplicación para mantenerla y actualizarla aplicando los nuevos conocimientos que voy adquiriendo.",
       "technologies": [
         "Java",
         "Android Views",
         "XML",
-        "Persistencia local"
+        "Room",
+        "Firebase"
       ]
     },
     {
       "id": "admotion",
       "name": "AdMotion",
-      "type": "Experimento móvil",
-      "status": "En fase temprana",
+      "type": "Aplicación móvil",
+      "status": "En fase temprana de diseño y desarrollo",
       "featured": false,
-      "summary": "Una exploración con Jetpack Compose para consultar de forma más cómoda insights relacionados con AdMob.",
-      "detail": "Todavía está demasiado verde para tratarlo como un producto completo; aparece como una línea de experimentación, no como una promesa.",
+      "summary": "Consulta de forma más cómoda y personalizada insights relacionados con AdMob en tus aplicaciones móviles.",
+      "detail": "Una exploración con Jetpack Compose para consultar de forma más cómoda y personalizada insights relacionados con AdMob. Aún no está disponible públicamente.",
       "technologies": [
         "Android",
-        "Jetpack Compose"
+        "Jetpack Compose",
+        "OAuth 2.0",
+        "Firebase",
+        "Room"
+      ]
+    },
+    {
+      "id": "argus-crypto",
+      "name": "ArgusCrypto",
+      "type": "Plataforma backend y de datos",
+      "status": "Archivado",
+      "featured": false,
+      "summary": "Ingesta, almacenamiento y visualización de precios de criptomonedas desde varios exchanges, con consulta histórica y actualización en tiempo real.",
+      "detail": "Integra Binance y Kraken mediante tareas periódicas con Celery y RabbitMQ, expone una API REST y un WebSocket con FastAPI y presenta los datos en un dashboard de Streamlit. El backend utiliza PostgreSQL, SQLAlchemy y Alembic, está organizado por capas de dominio, aplicación e infraestructura y cuenta con una suite amplia de pruebas.",
+      "technologies": [
+        "FastAPI",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "Celery",
+        "RabbitMQ",
+        "WebSockets",
+        "Streamlit",
+        "Plotly",
+        "Docker"
+      ]
+    },
+    {
+      "id": "meteo-analyzer",
+      "name": "MeteoAnalyzer",
+      "type": "API y procesamiento de datos",
+      "status": "Archivado",
+      "featured": false,
+      "summary": "Carga datos meteorológicos históricos por ciudad y expone estadísticas de temperatura y precipitación mediante una API REST.",
+      "detail": "Incluye un management command configurable para consultar Open-Meteo, resolver búsquedas ambiguas de ciudades y persistir los datos en PostgreSQL. La aplicación calcula estadísticas con Pandas, documenta la API con OpenAPI, se ejecuta mediante Docker Compose y cuenta con pruebas en sus capas principales.",
+      "technologies": [
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "PostgreSQL",
+        "Pandas",
+        "OpenAPI",
+        "Docker"
       ]
     },
     {
       "id": "ingiftory",
       "name": "Ingiftory",
-      "type": "Experimento web",
+      "type": "Aplicación web",
       "status": "Archivado",
       "featured": false,
-      "summary": "Inventario de regalos deseados con enlaces de compra y marcado de los artículos ya adquiridos.",
-      "detail": "Un proyecto anterior con Django y PostgreSQL que conservo como parte del recorrido, sin presentarlo como una aplicación activa.",
+      "summary": "Inventario de regalos deseados con enlaces de compra, marcado de los artículos ya adquiridos y sistema para ocultar los regalos escogidos al receptor.",
+      "detail": "Un proyecto con Django Admin y PostgreSQL que utilizo internamente para gestionar regalos con mi círculo cercano. No está disponible públicamente, está desplegado en un servidor privado con acceso mediante VPN.",
       "technologies": [
+        "Python",
         "Django",
-        "PostgreSQL"
+        "Django Admin",
+        "PostgreSQL",
+        "Portainer"
       ]
     }
   ],
   "education": {
-    "institution": "Universidad del País Vasco",
-    "degree": "Grado en Ingeniería Informática",
+    "institution": "Universidad del País Vasco · UPV/EHU",
+    "degree": "Grado en Ingeniería Informática · Mención en Computación",
     "period": "2019 — 2023",
     "highlights": [
-      "Mención internacional por cursar el grado en inglés.",
-      "Curso 2022/23 en Robert Gordon University mediante el programa Erasmus.",
+      "Mención internacional por cursar un porcentaje del grado en inglés.",
+      "Curso académico 2022/23 en Robert Gordon University (Escocia) mediante el programa Erasmus.",
       "Reconocimiento universitario a la excelencia académica.",
       "Clasificación para ICPC SWERC 2022."
     ],
@@ -508,5 +575,8 @@
   "courses": [
     "Argo CD Essential Guide for End Users with Practice — Udemy",
     "gRPC [Java] Master Class: Build Modern API & Microservices — Udemy"
-  ]
+  ],
+  "footer": {
+    "title": "¿Te interesa cómo pienso y construyo?"
+  }
 }
