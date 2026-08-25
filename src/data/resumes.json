@@ -2,8 +2,8 @@
   "default": "en",
   "locales": {
     "es": {
-      "file": null,
-      "fallback": "en"
+      "file": "/documents/cv-iker-pintado-es.pdf",
+      "fallback": null
     },
     "en": {
       "file": "/documents/cv-iker-pintado-en.pdf",
