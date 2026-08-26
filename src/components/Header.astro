@@ -90,7 +90,7 @@ const activeRoute = route.startsWith('projects') ? 'projects' : route;
         </nav>
         <div class="mobile-menu__actions">
           <a href={resume.href} download><Icon name="download" size={17} />{content.common.downloadCv}</a>
-          <a href={site.linkedin} target="_blank" rel="noreferrer noopener"><Icon name="linkedin" size={17} />{content.common.linkedin}</a>
+          <a class="button-link button-link--linkedin" href={site.linkedin} target="_blank" rel="noreferrer noopener"><Icon name="linkedin" size={17} />{content.common.linkedin}</a>
         </div>
         <div class="mobile-menu__bottom">
           <LanguageMenu lang={lang} route={route} label={content.common.language} placement="mobile" />

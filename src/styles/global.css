@@ -687,7 +687,7 @@ a {
   margin-top: 1rem;
 }
 
-.mobile-menu__actions a {
+.mobile-menu__actions > a:not(.button-link--linkedin) {
   display: flex;
   align-items: center;
   gap: 0.55rem;
@@ -698,12 +698,6 @@ a {
   font-size: 0.8rem;
   font-weight: 800;
   text-decoration: none;
-}
-
-.mobile-menu__actions a + a {
-  border: 1px solid var(--border);
-  background: transparent;
-  color: var(--text);
 }
 
 .mobile-menu__bottom {
