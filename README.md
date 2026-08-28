@@ -182,6 +182,10 @@ SITE_URL=https://www.example.com
 BASE_PATH=/
 ```
 
-## License and usage
+## License
 
-The personal and professional content belongs to Iker Pintado García. The code may be adapted to maintain this portfolio, but the texts, data and personal materials must not be reused as the identity of third parties.
+The source code is licensed under the MIT License.
+
+Personal, biographical and identity-related content is excluded from that
+license and may not be reused without permission. See [LICENSE](LICENSE) for
+details.
