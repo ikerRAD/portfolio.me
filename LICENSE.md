@@ -32,7 +32,7 @@ the resulting website.
 This includes, without limitation:
 
 - the name "Iker Pintado García";
-- résumé and curriculum vitae content;
+- curriculum vitae content;
 - employment history, education and professional experience;
 - personal and professional descriptions;
 - contact information;
