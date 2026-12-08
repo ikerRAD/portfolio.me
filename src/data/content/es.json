@@ -185,6 +185,7 @@
       "NumPy / Pandas",
       "Apache Spark",
       "Kafka",
+      "ClickHouse",
       "Kubernetes",
       "Redis",
       "Sistemas distribuidos",
@@ -274,19 +275,20 @@
       "highlights": [
         "Trabajo con propiedad end-to-end sobre los servicios en los que participo: diseño, desarrollo, pruebas, despliegue, mantenimiento, incidencias y evolución.",
         "Desarrollé junto a un equipo herramientas internas para interactuar con dispositivos conectados mediante servicios en tiempo real e integraciones con otros sistemas.",
+        "Ideé y desarrollé un framework interno para la creación de procesos ETL batch de forma rápida y consistente.",
         "Propuse la adopción de Grafana y construí dashboards sobre ClickHouse para sustituir y centralizar visualizaciones menos potentes y facilitar el análisis operativo de los datos.",
-        "Rediseñé por completo la interfaz interna de nuestra herramienta más utilizada con foco en mantenibilidad, componentes reutilizables y experiencia de uso.",
+        "Diseñé y desarrollé en equipo la arquitectura de cálculo de métricas en tiempo real y batch, con un enfoque incremental junto a una API de consulta flexible y ligera.",
         "Establecí la base inicial de testing con pytest en varios servicios, aplicando una estrategia incremental sobre el código nuevo o modificado.",
         "Participo en decisiones técnicas, priorización, revisión de código, coordinación de entregas y conversación directa con stakeholders."
       ],
       "metrics": [
         {
-          "value": "~90%",
-          "label": "cobertura en los repositorios críticos, partiendo de un código base sin pruebas"
+          "value": "100%",
+          "label": "cobertura de tests en los repositorios críticos, partiendo de un código base sin pruebas"
         },
         {
-          "value": "~70%",
-          "label": "reducción estimada del número de tareas manuales en flujos internos mediante automatización y nuevas herramientas"
+          "value": "15+",
+          "label": "jobs batch creados y desplegados en los primeros meses de adopción del framework interno de ETL, con un crecimiento sostenido desde entonces"
         }
       ],
       "technologies": [
@@ -295,6 +297,7 @@
         "FastAPI",
         "Dash",
         "Kafka",
+        "ClickHouse",
         "Redis",
         "MongoDB",
         "MySQL",
