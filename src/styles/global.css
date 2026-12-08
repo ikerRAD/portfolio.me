@@ -1327,9 +1327,12 @@ a {
 
 /* Phone mockup */
 .phone-figure {
-  --gym-green: #4f7728;
-  --gym-green-dark: #3e621f;
-  --gym-green-line: #8aa46e;
+  --gym-green: #2f6b3c;
+  --gym-green-dark: #2f6b3c;
+  --gym-mint: #b6efaf;
+  --gym-surface: #f8fbf3;
+  --gym-ink: #38423a;
+  --gym-divider: #cbd2c8;
 
   width: min(100%, 21rem);
   margin: 0;
@@ -1373,15 +1376,12 @@ a {
   height: 100%;
   overflow: hidden;
   border-radius: 2rem;
-  background: #fff;
-  color: #202420;
-
-  /* Important: no padding here.
-     The green header reaches the very top of the screen. */
+  background: var(--gym-surface);
+  color: var(--gym-ink);
   padding: 0;
 }
 
-/* App header */
+/* App bar */
 .phone-ui__appbar {
   display: flex;
   align-items: flex-end;
@@ -1389,65 +1389,68 @@ a {
   min-height: 4.5rem;
   background: var(--gym-green);
   color: #fff;
-  padding: 2rem 0.95rem 0.9rem;
-}
-
-.phone-ui__share {
-  width: 1.35rem;
-  height: 1.35rem;
-  fill: #fff;
-  stroke: #fff;
-  stroke-width: 1.8;
-  stroke-linecap: round;
+  padding: 2.4rem 1rem 0.85rem;
 }
 
 .phone-ui__appbar strong {
-  font-size: 1rem;
-  font-weight: 800;
+  font-size: 1.16rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.phone-ui__more {
+  width: 1.35rem;
+  height: 1.35rem;
+  fill: currentColor;
+  flex: none;
 }
 
 /* Tabs */
 .phone-ui__tabs {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  border-bottom: 1px solid #d7ddd4;
-  background: #fff;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  min-height: 3.1rem;
+  background: var(--gym-green);
 }
 
 .phone-ui__tabs span {
   position: relative;
-  padding: 0.8rem 0.4rem;
-  color: #646b63;
-  font-size: 0.68rem;
-  font-weight: 600;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  opacity: 0.65;
+  padding: 0.55rem 0.25rem 0.7rem;
+  font-size: 0.78rem;
+  font-weight: 650;
   text-align: center;
 }
 
 .phone-ui__tabs span.is-active {
-  color: var(--gym-green-dark);
+  opacity: 1;
 }
 
 .phone-ui__tabs span.is-active::after {
   position: absolute;
-  right: 0;
-  bottom: -1px;
-  left: 0;
-  height: 2px;
-  background: var(--gym-green);
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 3.5rem;
+  height: 0.25rem;
+  border-radius: 0.3rem 0.3rem 0 0;
+  background: var(--gym-mint);
   content: "";
 }
 
-/* Streak / Record */
+/* Streak and record */
 .phone-ui__stats-section {
-  border-bottom: 1px solid var(--gym-green-line);
-  padding: 0.65rem 0 0.7rem;
+  border-bottom: 1px solid var(--gym-divider);
+  padding: 0.55rem 0 0.7rem;
 }
 
 .phone-ui__stats {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  width: 58%;
-  margin-inline: auto;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
 }
 
 .phone-ui__stat {
@@ -1458,23 +1461,23 @@ a {
   text-align: center;
 }
 
+
 .phone-ui__stat span {
-  margin-bottom: 0.15rem;
-  color: #666d65;
-  font-size: 0.58rem;
+  color: var(--gym-ink);
+  font-size: 0.68rem;
 }
 
 .phone-ui__stat strong {
-  color: #202420;
-  font-size: 1.3rem;
+  color: var(--gym-green);
+  font-size: 1.52rem;
   font-weight: 500;
-  line-height: 1;
+  line-height: 1.3;
 }
 
-/* Mocked exercises */
+/* Exercises */
 .phone-ui__exercise-list {
   display: grid;
-  padding-inline: 0.9rem;
+  padding-inline: 0;
 }
 
 .phone-ui__exercise {
@@ -1482,58 +1485,72 @@ a {
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
   gap: 1rem;
-  min-height: 4.8rem;
-  border-bottom: 1px solid #ced4cc;
-  padding-block: 0.8rem;
+  min-height: 5.25rem;
+  border-bottom: 1px solid var(--gym-divider);
+  padding: 0.95rem 1rem;
 }
 
 .phone-ui__skeleton {
   display: grid;
-  gap: 0.42rem;
+  gap: 0.55rem;
   min-width: 0;
 }
 
 .phone-ui__skeleton span {
   display: block;
-  height: 0.38rem;
-  border-radius: 999px;
-  background: #deded7;
+  height: 0.48rem;
+  border-radius: 0.2rem;
+  background: #737a73;
 }
 
 .phone-ui__skeleton span:first-child {
-  width: 88%;
+  width: 75%;
 }
 
+.phone-ui__skeleton span:last-child {
+  width: 56%;
+  height: 0.38rem;
+  background: #d3d8d0;
+}
+
+.phone-ui__exercise:nth-child(2)
+.phone-ui__skeleton span:first-child {
+  width: 65%;
+}
+
+.phone-ui__exercise:nth-child(2)
+.phone-ui__skeleton span:last-child {
+  width: 48%;
+}
+
+.phone-ui__exercise:nth-child(3)
+.phone-ui__skeleton span:first-child {
+  width: 83%;
+}
+
+.phone-ui__exercise:nth-child(3)
 .phone-ui__skeleton span:last-child {
   width: 58%;
 }
 
-.phone-ui__exercise:nth-child(2) .phone-ui__skeleton span:first-child {
+.phone-ui__exercise:nth-child(4)
+.phone-ui__skeleton span:first-child {
   width: 72%;
 }
 
-.phone-ui__exercise:nth-child(2) .phone-ui__skeleton span:last-child {
-  width: 48%;
+/* Exercise checkboxes */
+.phone-ui__check {
+  width: 1.55rem;
+  height: 1.55rem;
+  flex: none;
+  stroke: var(--gym-ink);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
-.phone-ui__exercise:nth-child(3) .phone-ui__skeleton span:first-child {
-  width: 82%;
-}
-
-.phone-ui__exercise:nth-child(3) .phone-ui__skeleton span:last-child {
-  width: 63%;
-}
-
-.phone-ui__done {
-  min-width: 3.7rem;
-  border-radius: 0.35rem;
-  background: var(--gym-green-dark);
-  color: #fff;
-  padding: 0.52rem 0.6rem;
-  font-size: 0.58rem;
-  font-weight: 800;
-  line-height: 1;
-  text-align: center;
+.phone-ui__check.is-checked {
+  stroke: var(--gym-green-dark);
 }
 
 /* Principles */

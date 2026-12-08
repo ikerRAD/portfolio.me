@@ -185,6 +185,7 @@
       "NumPy / Pandas",
       "Apache Spark",
       "Kafka",
+      "ClickHouse",
       "Kubernetes",
       "Redis",
       "Sistema banatuak",
@@ -264,29 +265,30 @@
     {
       "id": "vivelibre",
       "company": "ViveLibre",
-      "role": "Senior Software Ingeniaria",
+      "role": "Software-ingeniari seniorra",
       "start": "2025-10",
       "end": null,
-      "period": "Urr 2025 — gaur egun",
+      "period": "2025eko urria — gaur egun",
       "featured": true,
       "homeSummary": "Telelaguntzako produktu propioa, datu-fluxuak eta konektatutako gailuetarako barne-tresnak.",
-      "summary": "Datuen analisi-taldeko kidea naiz telelaguntzako produktu propio baten pixkanakako abiaraztean. Konektatutako gailuek sortutako informazioarekin lotutako zerbitzu, fluxu eta barne-tresnekin lan egiten dut.",
+      "summary": "Datuen analisi-taldeko kidea naiz, telelaguntzako produktu propio baten pixkanakako abiarazte-prozesuan. Konektatutako gailuek sortutako informazioarekin lotutako zerbitzuetan, datu-fluxuetan eta barne-tresnetan lan egiten dut.",
       "highlights": [
-        "End-to-end erantzukizunarekin lan egiten dut parte hartzen dudan zerbitzuetan: diseinua, garapena, probak, hedapena, mantentzea, gorabeherak eta eboluzioa.",
-        "Taldearekin batera, konektatutako gailuekin denbora errealeko zerbitzuen eta beste sistema batzuekiko integrazioen bidez elkarreragiteko barne-tresnak garatu nituen.",
-        "Grafana erabiltzea proposatu nuen eta ClickHouse gaineko dashboard-ak eraiki nituen, ahalmen txikiagoko bistaratzeak ordezkatu eta zentralizatzeko eta datuen analisi operatiboa errazteko.",
-        "Gure barne-tresna erabilienaren interfazea erabat birdiseinatu nuen, mantengarritasunean, osagai berrerabilgarrietan eta erabiltzaile-esperientzian arreta jarriz.",
-        "pytest erabiliz testing-aren hasierako oinarria ezarri nuen hainbat zerbitzutan, kode berri edo aldatutakoaren gaineko estrategia inkrementala aplikatuz.",
-        "Erabaki teknikoetan, lehentasunen ezarpenean, kode-berrikuspenetan, entregen koordinazioan eta stakeholderekin zuzeneko elkarrizketetan parte hartzen dut."
+        "Hasieratik amaierara hartzen dut lantzen ditudan zerbitzuen ardura: diseinua, garapena, probak, hedapena, mantentze-lanak, gorabeheren kudeaketa eta bilakaera.",
+        "Taldearekin batera, konektatutako gailuekin elkarreragiteko barne-tresnak garatu nituen, denbora errealeko zerbitzuen eta beste sistema batzuekiko integrazioen bidez.",
+        "Batch ETL prozesuak azkar eta modu koherentean sortzeko barne-framework bat ideiatu eta garatu nuen.",
+        "Grafana erabiltzea proposatu nuen, eta ClickHouse gaineko dashboardak eraiki nituen, gaitasun mugatuagoko bistaratzeak ordezkatu eta zentralizatzeko, eta datuen analisi operatiboa errazteko.",
+        "Taldearekin batera, metrikak denbora errealean eta batch moduan kalkulatzeko arkitektura diseinatu eta garatu nuen, ikuspegi inkrementalarekin eta kontsultarako API arin eta malgu batekin.",
+        "Hainbat zerbitzutan pytest bidezko proben hasierako oinarria ezarri nuen, kode berriari edo aldatutakoari estrategia inkrementala aplikatuz.",
+        "Erabaki teknikoetan, lehentasunen ezarpenean, kode-berrikuspenetan, entregen koordinazioan eta stakeholderrekin zuzeneko komunikazioan parte hartzen dut."
       ],
       "metrics": [
         {
-          "value": "~%90",
-          "label": "estaldura biltegi kritikoetan, probarik gabeko kode-oinarri batetik abiatuta"
+          "value": "100%",
+          "label": "proben estaldura biltegi kritikoetan, probarik gabeko kode-oinarri batetik abiatuta"
         },
         {
-          "value": "~%70",
-          "label": "barne-fluxuetako eskuzko zereginen kopuruaren murrizketa estimatua, automatizazio eta tresna berrien bidez"
+          "value": "15+",
+          "label": "ETLrako barne-frameworka erabiltzen hasi eta lehen hilabeteetan sortu eta produkzioan ezarritako batch jobak, ordutik etengabeko hazkundearekin"
         }
       ],
       "technologies": [
@@ -295,6 +297,7 @@
         "FastAPI",
         "Dash",
         "Kafka",
+        "ClickHouse",
         "Redis",
         "MongoDB",
         "MySQL",

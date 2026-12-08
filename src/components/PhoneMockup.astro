@@ -11,22 +11,21 @@ const content = getContent(lang);
 ---
 
 <figure class="phone-figure">
-  <div class="phone-mockup" role="img" aria-label={caption ?? 'Gymgoals app preview'}>
+  <div
+      class="phone-mockup"
+      role="img"
+      aria-label={caption ?? 'Gymgoals app preview'}
+  >
     <div class="phone-mockup__speaker" aria-hidden="true"></div>
 
     <div class="phone-mockup__screen">
-      <div class="phone-ui__appbar">
+      <div class="phone-ui__appbar" aria-hidden="true">
         <strong>Gymgoals</strong>
 
-        <svg
-            class="phone-ui__share"
-            viewBox="0 0 24 24"
-            aria-hidden="true"
-        >
-          <circle cx="18" cy="5" r="2.5" />
-          <circle cx="6" cy="12" r="2.5" />
-          <circle cx="18" cy="19" r="2.5" />
-          <path d="M8.2 10.8 15.8 6.3M8.2 13.2l7.6 4.5" />
+        <svg class="phone-ui__more" viewBox="0 0 24 24">
+          <circle cx="12" cy="5" r="1.7" />
+          <circle cx="12" cy="12" r="1.7" />
+          <circle cx="12" cy="19" r="1.7" />
         </svg>
       </div>
 
@@ -35,60 +34,50 @@ const content = getContent(lang);
         <span>{content.gymgoals.training}</span>
       </div>
 
-      <div class="phone-ui__stats-section">
+      <div class="phone-ui__stats-section" aria-hidden="true">
         <div class="phone-ui__stats">
           <div class="phone-ui__stat">
             <span>{content.gymgoals.streak}</span>
-            <strong>7</strong>
+            <strong>0</strong>
           </div>
 
           <div class="phone-ui__stat">
             <span>{content.gymgoals.record}</span>
-            <strong>42</strong>
+            <strong>3</strong>
           </div>
         </div>
       </div>
 
       <div class="phone-ui__exercise-list" aria-hidden="true">
-        <article class="phone-ui__exercise">
-          <div class="phone-ui__skeleton">
-            <span></span>
-            <span></span>
-          </div>
-          <div class="phone-ui__done">{content.gymgoals.done}</div>
-        </article>
+        {Array.from({ length: 4 }, (_, index) => (
+            <div class="phone-ui__exercise">
+              <div class="phone-ui__skeleton">
+                <span></span>
+                <span></span>
+              </div>
 
-        <article class="phone-ui__exercise">
-          <div class="phone-ui__skeleton">
-            <span></span>
-            <span></span>
-          </div>
-          <div class="phone-ui__done">{content.gymgoals.done}</div>
-        </article>
+              <svg
+                  class:list={[
+                    'phone-ui__check',
+                    index % 2 === 0 && 'is-checked'
+                  ]}
+                  viewBox="0 0 24 24"
+                  fill="none"
+              >
+                <rect
+                    x="3"
+                    y="3"
+                    width="18"
+                    height="18"
+                    rx="1.1"
+                />
 
-        <article class="phone-ui__exercise">
-          <div class="phone-ui__skeleton">
-            <span></span>
-            <span></span>
-          </div>
-          <div class="phone-ui__done">{content.gymgoals.done}</div>
-        </article>
-
-        <article class="phone-ui__exercise">
-          <div class="phone-ui__skeleton">
-            <span></span>
-            <span></span>
-          </div>
-          <div class="phone-ui__done">{content.gymgoals.done}</div>
-        </article>
-
-        <article class="phone-ui__exercise">
-          <div class="phone-ui__skeleton">
-            <span></span>
-            <span></span>
-          </div>
-          <div class="phone-ui__done">{content.gymgoals.done}</div>
-        </article>
+                {index % 2 === 0 && (
+                    <path d="m7.2 12.2 3.2 3.2 6.6-7" />
+                )}
+              </svg>
+            </div>
+        ))}
       </div>
     </div>
   </div>
